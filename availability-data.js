@@ -13551,7 +13551,7 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": "2026-11-18T13:04Z",
+       "start": "2026-11-18T13:06Z",
        "end": "2026-11-30T23:59Z",
        "subscription": false,
        "subscriptionGift": false,

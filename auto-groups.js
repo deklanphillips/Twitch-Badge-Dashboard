@@ -9,16 +9,13 @@ const AUTO_BADGE_GROUPS = {
   "bronze-chain": "auto-fa89f134",
   "charizard": "auto-49ee8979",
   "charmeleon": "auto-49ee8979",
-  "clover": "auto-093c15ed",
   "diamond-chain": "auto-fa89f134",
   "gengar": "auto-e7b71db3",
   "gold-chain": "auto-fa89f134",
   "haunter": "auto-e7b71db3",
   "horde": "auto-97cb3c05",
   "ivysaur": "auto-4af09e92",
-  "joy": "auto-093c15ed",
   "miami-chain": "auto-fa89f134",
-  "pearl": "auto-093c15ed",
   "purple-chain": "auto-fa89f134",
   "runescape-quest-icon": "auto-81f35b95",
   "runescape-santa-hat": "auto-81f35b95",
@@ -29,7 +26,6 @@ const AUTO_BADGE_GROUPS = {
   "welcome-2-miami": "auto-4e68538d"
 };
 const AUTO_GROUP_LABELS = {
-  "auto-093c15ed": "PAYDAY 3",
   "auto-49ee8979": "Evolution for Charmander",
   "auto-4af09e92": "Evolution for Bulbasaur",
   "auto-4e68538d": "Grand Theft Auto VI (Subscribe)",
