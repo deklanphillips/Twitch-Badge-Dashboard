@@ -458,7 +458,12 @@
   "runescape-gnome-plush",
   "runescape-quest-icon",
   "runescape-sant-hat",
-  "runescape-santa-hat"
+  "runescape-santa-hat",
+  "fallout-76-world-pets",
+  "giving",
+  "givinger",
+  "givingest",
+  "support-a-streamer-2027"
  ],
  "live": [
   "two-point-museum",
@@ -1935,6 +1940,14 @@
    "name": "RuneScape Gnome Plush",
    "requirement": "Sub or gift sub",
    "description": "Subscribe or Gift 1 sub to any channel streaming in the Old School RuneScape category."
+  },
+  "set:runescape-santa-hat": {
+   "id": "1577104300986077494",
+   "start": 1796083200000,
+   "end": 1798415940000,
+   "name": "RuneScape Santa Hat",
+   "requirement": "Watch 60 minutes",
+   "description": "Watch 60 minutes of any channel streaming in the Old School RuneScape category during December 2026."
   }
  }
 }
