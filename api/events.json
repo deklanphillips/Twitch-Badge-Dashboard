@@ -2415,6 +2415,26 @@
   }
  },
  {
+  "name": "RuneScape Santa Hat",
+  "channel": "Old School RuneScape",
+  "description": "Watch 60 minutes of any channel streaming in the Old School RuneScape category during December 2026.",
+  "emoji": "✨",
+  "requirement": "Watch 60 minutes",
+  "start": "2026-12-01T00:00:00.000Z",
+  "end": "2026-12-27T23:59:00.000Z",
+  "badge": {
+   "set": "runescape-santa-hat",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "Old School RuneScape category",
+   "url": "https://www.twitch.tv/directory/category/old-school-runescape"
+  }
+ },
+ {
   "name": "Blastoise",
   "channel": "Just Chatting",
   "description": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
