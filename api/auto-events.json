@@ -2508,5 +2508,40 @@
    "label": "Old School RuneScape category",
    "url": "https://www.twitch.tv/directory/category/old-school-runescape"
   }
+ },
+ {
+  "name": "Fallout 76: World Pets",
+  "channel": "Twitch",
+  "description": "This badge was earned by subscribing or gifting a sub to a Fallout 76 creator during the launch of Fallout 76 World Pets.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-11-30T23:29:22Z",
+  "end": null,
+  "badge": {
+   "set": "fallout-76-world-pets",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false
+ },
+ {
+  "name": "Support a Streamer 2027",
+  "channel": "World of Tanks",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the World of Tanks category during Holiday Ops 2027",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-11-30T23:29:22Z",
+  "end": null,
+  "badge": {
+   "set": "support-a-streamer-2027",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false,
+  "where": {
+   "type": "category",
+   "label": "World of Tanks category",
+   "url": "https://www.twitch.tv/directory/category/world-of-tanks"
+  }
  }
 ]
