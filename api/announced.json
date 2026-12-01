@@ -463,7 +463,12 @@
   "giving",
   "givinger",
   "givingest",
-  "support-a-streamer-2027"
+  "support-a-streamer-2027",
+  "dragonwilds-prayer-icon",
+  "two-point-dino",
+  "two-point-pet-rock",
+  "witcher-holidays-ciri",
+  "witcher-holidays-geralt"
  ],
  "live": [
   "two-point-museum",
@@ -619,7 +624,8 @@
   "welcome-2-miami",
   "golden-iguana",
   "runescape-bones",
-  "runescape-gnome-plush"
+  "runescape-gnome-plush",
+  "runescape-santa-hat"
  ],
  "emotes": [
   "emotesv2_09a0aeda7a6b4722b97429ddb591e028",
@@ -1909,14 +1915,6 @@
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by subbing to a GTAVI streamer during launch."
   },
-  "set:golden-iguana": {
-   "id": "1570990026450280579",
-   "start": 1794999600000,
-   "end": 1796111940000,
-   "name": "Golden Iguana",
-   "requirement": "See badge page",
-   "description": "This badge was earned by securing all the Emotes and Badges from the GTAVI launch. "
-  },
   "set:doom-the-dark-ages": {
    "id": "1571677324418617395",
    "start": 1794848400000,
@@ -1948,6 +1946,14 @@
    "name": "RuneScape Santa Hat",
    "requirement": "Watch 60 minutes",
    "description": "Watch 60 minutes of any channel streaming in the Old School RuneScape category during December 2026."
+  },
+  "set:fallout-76-world-pets": {
+   "id": "1577293262782472213",
+   "start": 1796144400000,
+   "end": 1798477140000,
+   "name": "Fallout 76: World Pets",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a Fallout 76 creator during the launch of Fallout 76 World Pets."
   }
  }
 }
