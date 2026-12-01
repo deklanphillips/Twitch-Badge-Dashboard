@@ -13638,5 +13638,51 @@ const BADGE_AVAILABILITY = {
        ]
      }
    ]
+ },
+ "fallout-76-world-pets": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-01T17:00Z",
+       "end": "2026-12-28T16:59Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Fallout 76",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "support-a-streamer-2027": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "World of Tanks",
+           "href": ""
+         }
+       ]
+     }
+   ]
  }
 };
