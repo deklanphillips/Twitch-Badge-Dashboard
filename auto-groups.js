@@ -3,32 +3,21 @@
 // the same event that share a requirement collapse into one timeline bar.
 // Hand-curated overrides live in groups.js and take precedence.
 const AUTO_BADGE_GROUPS = {
-  "alliance": "auto-97cb3c05",
   "blastoise": "auto-c0cac201",
-  "bleed-miami": "auto-4e68538d",
-  "bronze-chain": "auto-fa89f134",
   "charizard": "auto-49ee8979",
   "charmeleon": "auto-49ee8979",
-  "diamond-chain": "auto-fa89f134",
+  "festive-gift": "auto-1402f3e1",
+  "festive-skull": "auto-1402f3e1",
   "gengar": "auto-e7b71db3",
-  "gold-chain": "auto-fa89f134",
   "haunter": "auto-e7b71db3",
-  "horde": "auto-97cb3c05",
   "ivysaur": "auto-4af09e92",
-  "miami-chain": "auto-fa89f134",
-  "purple-chain": "auto-fa89f134",
-  "scored-big": "auto-4e68538d",
-  "silver-chain": "auto-fa89f134",
   "venusaur": "auto-4af09e92",
-  "wartortle": "auto-c0cac201",
-  "welcome-2-miami": "auto-4e68538d"
+  "wartortle": "auto-c0cac201"
 };
 const AUTO_GROUP_LABELS = {
+  "auto-1402f3e1": "Sea of Thieves",
   "auto-49ee8979": "Evolution for Charmander",
   "auto-4af09e92": "Evolution for Bulbasaur",
-  "auto-4e68538d": "Grand Theft Auto VI (Subscribe)",
-  "auto-97cb3c05": "World of Warcraft: Forever",
   "auto-c0cac201": "Evolution for Squirtle",
-  "auto-e7b71db3": "Pokemon Night Out 2026",
-  "auto-fa89f134": "Grand Theft Auto VI (Watch)"
+  "auto-e7b71db3": "Pokemon Night Out 2026"
 };
