@@ -468,7 +468,31 @@
   "two-point-dino",
   "two-point-pet-rock",
   "witcher-holidays-ciri",
-  "witcher-holidays-geralt"
+  "witcher-holidays-geralt",
+  "ace-combat-8-tasha",
+  "apex-sigil",
+  "clixmas",
+  "empoleon",
+  "extractionin",
+  "festive-gift",
+  "festive-skull",
+  "gold-recap",
+  "golduck",
+  "munchlax",
+  "pinata-breaker",
+  "pinata-mvp",
+  "piplup",
+  "predator-icon",
+  "prinplup",
+  "psyduck",
+  "purple-recap",
+  "rustmas-2026",
+  "santa-clix",
+  "silver-recap",
+  "slowbro",
+  "slowpoke",
+  "snorlax",
+  "st-trina"
  ],
  "live": [
   "two-point-museum",
@@ -625,7 +649,16 @@
   "golden-iguana",
   "runescape-bones",
   "runescape-gnome-plush",
-  "runescape-santa-hat"
+  "runescape-santa-hat",
+  "runescape-quest-icon",
+  "fallout-76-world-pets",
+  "two-point-dino",
+  "two-point-pet-rock",
+  "witcher-holidays-ciri",
+  "witcher-holidays-geralt",
+  "giving",
+  "givinger",
+  "givingest"
  ],
  "emotes": [
   "emotesv2_09a0aeda7a6b4722b97429ddb591e028",
@@ -1954,6 +1987,78 @@
    "name": "Fallout 76: World Pets",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by subscribing or gifting a sub to a Fallout 76 creator during the launch of Fallout 76 World Pets."
+  },
+  "set:runescape-quest-icon": {
+   "id": "1577640838429933602",
+   "start": 1796209200000,
+   "end": 1797551940000,
+   "name": "RuneScape Quest Icon",
+   "requirement": "Watch 60 minutes",
+   "description": "Watch 60 minutes of any channel streaming in the RuneScape category"
+  },
+  "set:two-point-dino": {
+   "id": "1577640843416961087",
+   "start": 1796137200000,
+   "end": 1798556280000,
+   "name": "Two Point Dino",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Two Point Museum category."
+  },
+  "set:two-point-pet-rock": {
+   "id": "1577640848966029433",
+   "start": 1796137200000,
+   "end": 1798556280000,
+   "name": "Two Point Pet Rock",
+   "requirement": "Watch 30 minutes",
+   "description": "This badge was earned by watching a streamer in the Two Point Museum category for 30 minutes"
+  },
+  "set:witcher-holidays-ciri": {
+   "id": "1577640853239767160",
+   "start": 1796123040000,
+   "end": 1797245940000,
+   "name": "Witcher Holidays Ciri",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in The Witcher 3: Wild Hunt Remastered category"
+  },
+  "set:witcher-holidays-geralt": {
+   "id": "1577640857870278656",
+   "start": 1796123040000,
+   "end": 1797245940000,
+   "name": "Witcher Holidays Geralt",
+   "requirement": "Watch 30 minutes",
+   "description": "This badge was earned by watching a streamer in The Witcher 3: Wild Hunt Remastered category for 30 minutes"
+  },
+  "set:st-trina": {
+   "id": "1577640891294810132",
+   "start": 1796342400000,
+   "end": 1798761599000,
+   "name": "St Trina",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category."
+  },
+  "set:giving": {
+   "id": "1577640941248974949",
+   "start": 1796083200000,
+   "end": 1797206399000,
+   "name": "Giving",
+   "requirement": "See badge page",
+   "description": "This badge was earned by donating $5 or more during Twitch Together for Good 2026!"
+  },
+  "set:givinger": {
+   "id": "1577640991244947459",
+   "start": 1796083200000,
+   "end": 1797206399000,
+   "name": "Giving-er",
+   "requirement": "See badge page",
+   "description": "This badge was earned by donating $50 or more during Twitch Together for Good 2026!"
+  },
+  "set:givingest": {
+   "id": "1577641042209935440",
+   "start": 1796083200000,
+   "end": 1797206399000,
+   "name": "Giving-est",
+   "requirement": "See badge page",
+   "description": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!"
   }
  }
 }
