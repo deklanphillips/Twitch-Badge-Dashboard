@@ -13597,8 +13597,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-02T11:00Z",
+       "end": "2026-12-17T23:59Z",
        "subscription": false,
        "subscriptionGift": false,
        "bits": false,
@@ -13679,6 +13679,402 @@ const BADGE_AVAILABILITY = {
        "categories": [
          {
            "name": "World of Tanks",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "ace-combat-8-tasha": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "ACE COMBAT 8: WINGS OF THEVE",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "apex-sigil": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 30,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Apex Legends",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "clixmas": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "channels": [
+         {
+           "name": "Clix",
+           "href": "https://www.twitch.tv/clix"
+         }
+       ]
+     }
+   ]
+ },
+ "dragonwilds-prayer-icon": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "RuneScape: Dragonwilds",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "extractionin": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 15,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Escape from Tarkov",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "festive-gift": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Sea of Thieves",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "festive-skull": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Sea of Thieves",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "giving": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-01T00:00:00Z",
+       "end": "2026-12-13T23:59:59Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
+     }
+   ]
+ },
+ "givinger": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-01T00:00:00Z",
+       "end": "2026-12-13T23:59:59Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
+     }
+   ]
+ },
+ "givingest": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-01T00:00:00Z",
+       "end": "2026-12-13T23:59:59Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
+     }
+   ]
+ },
+ "predator-icon": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Apex Legends",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "rustmas-2026": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Rust",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "santa-clix": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": false,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "channels": [
+         {
+           "name": "Clix",
+           "href": "https://www.twitch.tv/clix"
+         }
+       ]
+     }
+   ]
+ },
+ "st-trina": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-04T00:00:00Z",
+       "end": "2026-12-31T23:59:59Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "ELDEN RING",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "two-point-dino": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-01T15:00Z",
+       "end": "2026-12-29T14:58Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Two Point Museum",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "two-point-pet-rock": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-01T15:00Z",
+       "end": "2026-12-29T14:58Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 30,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Two Point Museum",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "witcher-holidays-ciri": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-01T11:04Z",
+       "end": "2026-12-14T10:59Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "The Witcher 3: Wild Hunt Remastered",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "witcher-holidays-geralt": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-01T11:04Z",
+       "end": "2026-12-14T10:59Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 30,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "The Witcher 3: Wild Hunt Remastered",
            "href": ""
          }
        ]

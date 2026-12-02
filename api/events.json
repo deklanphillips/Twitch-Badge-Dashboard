@@ -2415,6 +2415,26 @@
   }
  },
  {
+  "name": "RuneScape Quest Icon",
+  "channel": "RuneScape",
+  "description": "Watch 60 minutes of any channel streaming in the RuneScape category",
+  "emoji": "✨",
+  "requirement": "Watch 60 minutes",
+  "start": "2026-12-02T11:00:00.000Z",
+  "end": "2026-12-17T23:59:00.000Z",
+  "badge": {
+   "set": "runescape-quest-icon",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "RuneScape category",
+   "url": "https://www.twitch.tv/directory/category/runescape"
+  }
+ },
+ {
   "name": "RuneScape Santa Hat",
   "channel": "Old School RuneScape",
   "description": "Watch 60 minutes of any channel streaming in the Old School RuneScape category during December 2026.",
@@ -2448,6 +2468,86 @@
   },
   "auto": true,
   "confirmed": true
+ },
+ {
+  "name": "Two Point Dino",
+  "channel": "Two Point Museum",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Two Point Museum category.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-01T15:00:00.000Z",
+  "end": "2026-12-29T14:58:00.000Z",
+  "badge": {
+   "set": "two-point-dino",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "Two Point Museum category",
+   "url": "https://www.twitch.tv/directory/category/two-point-museum"
+  }
+ },
+ {
+  "name": "Two Point Pet Rock",
+  "channel": "Two Point Museum",
+  "description": "This badge was earned by watching a streamer in the Two Point Museum category for 30 minutes",
+  "emoji": "✨",
+  "requirement": "Watch 30 minutes",
+  "start": "2026-12-01T15:00:00.000Z",
+  "end": "2026-12-29T14:58:00.000Z",
+  "badge": {
+   "set": "two-point-pet-rock",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "Two Point Museum category",
+   "url": "https://www.twitch.tv/directory/category/two-point-museum"
+  }
+ },
+ {
+  "name": "Witcher Holidays Ciri",
+  "channel": "Witcher 3: Wild Hunt Remastered",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in The Witcher 3: Wild Hunt Remastered category",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-01T11:04:00.000Z",
+  "end": "2026-12-14T10:59:00.000Z",
+  "badge": {
+   "set": "witcher-holidays-ciri",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "Witcher 3: Wild Hunt Remastered category",
+   "url": "https://www.twitch.tv/directory/category/witcher-3-wild-hunt-remastered"
+  }
+ },
+ {
+  "name": "Witcher Holidays Geralt",
+  "channel": "Witcher 3: Wild Hunt Remastered",
+  "description": "This badge was earned by watching a streamer in The Witcher 3: Wild Hunt Remastered category for 30 minutes",
+  "emoji": "✨",
+  "requirement": "Watch 30 minutes",
+  "start": "2026-12-01T11:04:00.000Z",
+  "end": "2026-12-14T10:59:00.000Z",
+  "badge": {
+   "set": "witcher-holidays-geralt",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "Witcher 3: Wild Hunt Remastered category",
+   "url": "https://www.twitch.tv/directory/category/witcher-3-wild-hunt-remastered"
+  }
  },
  {
   "name": "Blastoise",
@@ -2497,6 +2597,45 @@
   "end": "2027-01-30T22:59:00.000Z",
   "badge": {
    "set": "gengar",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
+  "name": "Giving",
+  "channel": "Twitch",
+  "description": "This badge was earned by donating $5 or more during Twitch Together for Good 2026!",
+  "requirement": "See badge page",
+  "start": "2026-12-01T00:00:00.000Z",
+  "end": "2026-12-13T23:59:59.000Z",
+  "badge": {
+   "set": "giving",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
+  "name": "Giving-er",
+  "channel": "Twitch",
+  "description": "This badge was earned by donating $50 or more during Twitch Together for Good 2026!",
+  "requirement": "See badge page",
+  "start": "2026-12-01T00:00:00.000Z",
+  "end": "2026-12-13T23:59:59.000Z",
+  "badge": {
+   "set": "givinger",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
+  "name": "Giving-est",
+  "channel": "Twitch",
+  "description": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!",
+  "requirement": "See badge page",
+  "start": "2026-12-01T00:00:00.000Z",
+  "end": "2026-12-13T23:59:59.000Z",
+  "badge": {
+   "set": "givingest",
    "version": "1"
   },
   "confirmed": true
