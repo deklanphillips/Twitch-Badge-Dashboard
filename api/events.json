@@ -2550,6 +2550,26 @@
   }
  },
  {
+  "name": "St Trina",
+  "channel": "ELDEN RING",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-04T00:00:00.000Z",
+  "end": "2026-12-31T23:59:59.000Z",
+  "badge": {
+   "set": "st-trina",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "ELDEN RING category",
+   "url": "https://www.twitch.tv/directory/category/elden-ring"
+  }
+ },
+ {
   "name": "Blastoise",
   "channel": "Just Chatting",
   "description": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
