@@ -13689,8 +13689,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-03T08:00Z",
+       "end": "2026-12-31T07:59Z",
        "subscription": true,
        "subscriptionGift": true,
        "bits": false,
@@ -13735,13 +13735,13 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-02T08:00Z",
+       "end": "2026-12-13T23:29Z",
        "subscription": false,
        "subscriptionGift": false,
        "bits": false,
        "watch": true,
-       "watchMinutes": 0,
+       "watchMinutes": 180,
        "clip": false,
        "turbo": false,
        "twitchcon": false,
@@ -13947,8 +13947,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-02T08:00Z",
+       "end": "2026-12-13T23:29Z",
        "subscription": false,
        "subscriptionGift": true,
        "bits": false,
@@ -14075,6 +14075,29 @@ const BADGE_AVAILABILITY = {
        "categories": [
          {
            "name": "The Witcher 3: Wild Hunt Remastered",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "jeff-pool": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Marvel Rivals",
            "href": ""
          }
        ]
