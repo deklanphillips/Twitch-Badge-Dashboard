@@ -2550,6 +2550,61 @@
   }
  },
  {
+  "name": "ACE COMBAT 8 Tasha",
+  "channel": "ACE COMBAT",
+  "description": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-03T08:00:00.000Z",
+  "end": "2026-12-31T07:59:00.000Z",
+  "badge": {
+   "set": "ace-combat-8-tasha",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "ACE COMBAT category",
+   "url": "https://www.twitch.tv/directory/category/ace-combat"
+  }
+ },
+ {
+  "name": "Clixmas",
+  "channel": "Clix",
+  "description": "This badge was earned by watching Clix during Clixmas!",
+  "emoji": "✨",
+  "requirement": "Watch to earn",
+  "start": "2026-12-02T08:00:00.000Z",
+  "end": "2026-12-13T23:29:00.000Z",
+  "badge": {
+   "set": "clixmas",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "Clix category",
+   "url": "https://www.twitch.tv/directory/category/clix"
+  }
+ },
+ {
+  "name": "Santa Clix",
+  "channel": "Twitch",
+  "description": "This badge was earned by gifting 3 subs in Clix's channel during Clixmas.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-02T08:00:00.000Z",
+  "end": "2026-12-13T23:29:00.000Z",
+  "badge": {
+   "set": "santa-clix",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true
+ },
+ {
   "name": "St Trina",
   "channel": "ELDEN RING",
   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.",
