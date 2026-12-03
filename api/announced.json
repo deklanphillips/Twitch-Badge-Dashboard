@@ -492,7 +492,12 @@
   "slowbro",
   "slowpoke",
   "snorlax",
-  "st-trina"
+  "st-trina",
+  "aion-2",
+  "chijiko",
+  "fast53",
+  "jeff-pool",
+  "mega-man"
  ],
  "live": [
   "two-point-museum",
@@ -658,7 +663,10 @@
   "witcher-holidays-geralt",
   "giving",
   "givinger",
-  "givingest"
+  "givingest",
+  "ace-combat-8-tasha",
+  "clixmas",
+  "santa-clix"
  ],
  "emotes": [
   "emotesv2_09a0aeda7a6b4722b97429ddb591e028",
@@ -2059,6 +2067,30 @@
    "name": "Giving-est",
    "requirement": "See badge page",
    "description": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!"
+  },
+  "set:ace-combat-8-tasha": {
+   "id": "1578042593009344662",
+   "start": 1796284800000,
+   "end": 1798703940000,
+   "name": "ACE COMBAT 8 Tasha",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer."
+  },
+  "set:clixmas": {
+   "id": "1578042599380488214",
+   "start": 1796198400000,
+   "end": 1797204540000,
+   "name": "Clixmas",
+   "requirement": "Watch to earn",
+   "description": "This badge was earned by watching Clix during Clixmas!"
+  },
+  "set:santa-clix": {
+   "id": "1578042603843096708",
+   "start": 1796198400000,
+   "end": 1797204540000,
+   "name": "Santa Clix",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by gifting 3 subs in Clix's channel during Clixmas."
   }
  }
 }
