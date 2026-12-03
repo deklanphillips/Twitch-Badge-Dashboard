@@ -2858,5 +2858,100 @@
    "label": "ELDEN RING category",
    "url": "https://www.twitch.tv/directory/category/elden-ring"
   }
+ },
+ {
+  "name": "Aion 2",
+  "channel": "Aion 2",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-03T13:37:48Z",
+  "end": null,
+  "badge": {
+   "set": "aion-2",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false,
+  "where": {
+   "type": "category",
+   "label": "Aion 2 category",
+   "url": "https://www.twitch.tv/directory/category/aion-2"
+  }
+ },
+ {
+  "name": "Chijiko",
+  "channel": "Nioh 3",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Nioh 3 category during the 10th anniversary of the Nioh franchise!",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-03T13:37:48Z",
+  "end": null,
+  "badge": {
+   "set": "chijiko",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false,
+  "where": {
+   "type": "category",
+   "label": "Nioh 3 category",
+   "url": "https://www.twitch.tv/directory/category/nioh-3"
+  }
+ },
+ {
+  "name": "Fast53",
+  "channel": "Ludwig's Fast53 event",
+  "description": "This badge was earned by watching Ludwig's Fast53 event!",
+  "emoji": "✨",
+  "requirement": "Watch to earn",
+  "start": "2026-12-03T13:37:48Z",
+  "end": null,
+  "badge": {
+   "set": "fast53",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false,
+  "where": {
+   "type": "category",
+   "label": "Ludwig's Fast53 event category",
+   "url": "https://www.twitch.tv/directory/category/ludwig-s-fast53-event"
+  }
+ },
+ {
+  "name": "Jeff-Pool",
+  "channel": "Marvel Rivals",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-03T13:37:48Z",
+  "end": null,
+  "badge": {
+   "set": "jeff-pool",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false,
+  "where": {
+   "type": "category",
+   "label": "Marvel Rivals category",
+   "url": "https://www.twitch.tv/directory/category/marvel-rivals"
+  }
+ },
+ {
+  "name": "Mega Man",
+  "channel": "Twitch",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-03T13:37:48Z",
+  "end": null,
+  "badge": {
+   "set": "mega-man",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false
  }
 ]
