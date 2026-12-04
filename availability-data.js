@@ -13970,8 +13970,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": "2026-12-04T00:00:00Z",
-       "end": "2026-12-31T23:59:59Z",
+       "start": "2026-12-04T08:00Z",
+       "end": "2027-01-01T07:59Z",
        "subscription": true,
        "subscriptionGift": true,
        "bits": false,
@@ -14085,6 +14085,52 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
+       "start": "2026-12-04T08:00Z",
+       "end": "2026-12-19T07:58Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Marvel Rivals",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "aion-2": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-04T08:00Z",
+       "end": "2026-12-19T07:58Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "AION 2",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "chijiko": {
+   "added": null,
+   "avail": [
+     {
        "start": null,
        "end": null,
        "subscription": true,
@@ -14097,7 +14143,84 @@ const BADGE_AVAILABILITY = {
        "twitchcon": false,
        "categories": [
          {
-           "name": "Marvel Rivals",
+           "name": "Nioh 3",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "fast53": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-04T08:00Z",
+       "end": "2026-12-07T07:59Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 600,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Fast53",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "mega-man": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "RESIDENT EVIL: requiem",
+           "href": ""
+         },
+         {
+           "name": "Street Fighter 6",
+           "href": ""
+         },
+         {
+           "name": "Onimusha: Way of the Sword",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "merlies": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 30,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "The Merlies",
            "href": ""
          }
        ]
