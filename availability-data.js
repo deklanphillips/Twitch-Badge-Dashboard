@@ -14226,5 +14226,103 @@ const BADGE_AVAILABILITY = {
        ]
      }
    ]
+ },
+ "brysko": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Warframe",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "dnd-mimic": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Dungeons & Dragons",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "dnd-red-dragon": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 30,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Dungeons & Dragons",
+           "href": ""
+         }
+       ],
+       "channels": [
+         {
+           "name": "dnd",
+           "href": "https://www.twitch.tv/dnd"
+         }
+       ]
+     }
+   ]
+ },
+ "xenoflora": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 30,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Warframe",
+           "href": ""
+         }
+       ]
+     }
+   ]
  }
 };
