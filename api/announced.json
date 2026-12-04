@@ -497,7 +497,8 @@
   "chijiko",
   "fast53",
   "jeff-pool",
-  "mega-man"
+  "mega-man",
+  "merlies"
  ],
  "live": [
   "two-point-museum",
@@ -666,7 +667,11 @@
   "givingest",
   "ace-combat-8-tasha",
   "clixmas",
-  "santa-clix"
+  "santa-clix",
+  "st-trina",
+  "aion-2",
+  "fast53",
+  "jeff-pool"
  ],
  "emotes": [
   "emotesv2_09a0aeda7a6b4722b97429ddb591e028",
@@ -2038,8 +2043,8 @@
   },
   "set:st-trina": {
    "id": "1577640891294810132",
-   "start": 1796342400000,
-   "end": 1798761599000,
+   "start": 1796371200000,
+   "end": 1798790340000,
    "name": "St Trina",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category."
@@ -2091,6 +2096,30 @@
    "name": "Santa Clix",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by gifting 3 subs in Clix's channel during Clixmas."
+  },
+  "set:aion-2": {
+   "id": "1578326395908661309",
+   "start": 1796371200000,
+   "end": 1797667080000,
+   "name": "Aion 2",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!"
+  },
+  "set:fast53": {
+   "id": "1578326400254091415",
+   "start": 1796371200000,
+   "end": 1796630340000,
+   "name": "Fast53",
+   "requirement": "Watch to earn",
+   "description": "This badge was earned by watching Ludwig's Fast53 event!"
+  },
+  "set:jeff-pool": {
+   "id": "1578326404171304993",
+   "start": 1796371200000,
+   "end": 1797667080000,
+   "name": "Jeff-Pool",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!"
   }
  }
 }
