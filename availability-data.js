@@ -14219,6 +14219,14 @@ const BADGE_AVAILABILITY = {
          {
            "name": "Dragon's Dogma II",
            "href": ""
+         },
+         {
+           "name": "Dragon's Dogma: Dark Arisen",
+           "href": ""
+         },
+         {
+           "name": "Mega Man 11",
+           "href": ""
          }
        ]
      }
