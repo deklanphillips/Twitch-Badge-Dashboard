@@ -502,7 +502,8 @@
   "brysko",
   "dnd-mimic",
   "dnd-red-dragon",
-  "xenoflora"
+  "xenoflora",
+  "2026-gtws-finals---skyline"
  ],
  "live": [
   "two-point-museum",
@@ -675,7 +676,8 @@
   "st-trina",
   "aion-2",
   "fast53",
-  "jeff-pool"
+  "jeff-pool",
+  "mega-man"
  ],
  "emotes": [
   "emotesv2_09a0aeda7a6b4722b97429ddb591e028",
@@ -2124,6 +2126,22 @@
    "name": "Jeff-Pool",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!"
+  },
+  "set:mega-man": {
+   "id": "1578659330415268020",
+   "start": 1796371200000,
+   "end": 1797667140000,
+   "name": "Mega Man",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!"
+  },
+  "set:2026-gtws-finals---skyline": {
+   "id": "1578659334332612720",
+   "start": 1796457600000,
+   "end": 1797667140000,
+   "name": "2026 GTWS Finals - Skyline",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Gran Turismo 7 category during the 2026 Gran Turismo World Series Finals."
   }
  }
 }
