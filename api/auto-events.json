@@ -3048,5 +3048,25 @@
    "label": "a Warframe streamer category",
    "url": "https://www.twitch.tv/directory/category/a-warframe-streamer"
   }
+ },
+ {
+  "name": "2026 GTWS Finals - Skyline",
+  "channel": "Gran Turismo 7",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Gran Turismo 7 category during the 2026 Gran Turismo World Series Finals.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-05T06:28:30Z",
+  "end": null,
+  "badge": {
+   "set": "2026-gtws-finals---skyline",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false,
+  "where": {
+   "type": "category",
+   "label": "Gran Turismo 7 category",
+   "url": "https://www.twitch.tv/directory/category/gran-turismo-7"
+  }
  }
 ]
