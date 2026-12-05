@@ -14177,8 +14177,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-04T08:00Z",
+       "end": "2026-12-19T07:59Z",
        "subscription": true,
        "subscriptionGift": true,
        "bits": false,
@@ -14189,15 +14189,35 @@ const BADGE_AVAILABILITY = {
        "twitchcon": false,
        "categories": [
          {
-           "name": "RESIDENT EVIL: requiem",
-           "href": ""
-         },
-         {
            "name": "Street Fighter 6",
            "href": ""
          },
          {
+           "name": "RESIDENT EVIL: requiem",
+           "href": ""
+         },
+         {
            "name": "Onimusha: Way of the Sword",
+           "href": ""
+         },
+         {
+           "name": "PRAGMATA",
+           "href": ""
+         },
+         {
+           "name": "MEGA MAN STAR FORCE: Legacy Collection",
+           "href": ""
+         },
+         {
+           "name": "Monster Hunter Wilds",
+           "href": ""
+         },
+         {
+           "name": "MONSTER HUNTER STORIES 3: TWISTED REFLECTION",
+           "href": ""
+         },
+         {
+           "name": "Dragon's Dogma II",
            "href": ""
          }
        ]
@@ -14319,6 +14339,29 @@ const BADGE_AVAILABILITY = {
        "categories": [
          {
            "name": "Warframe",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "2026-gtws-finals---skyline": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-05T08:00Z",
+       "end": "2026-12-19T07:59Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Gran Turismo 7",
            "href": ""
          }
        ]

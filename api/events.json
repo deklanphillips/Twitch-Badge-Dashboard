@@ -2685,6 +2685,21 @@
   }
  },
  {
+  "name": "Mega Man",
+  "channel": "Twitch",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-04T08:00:00.000Z",
+  "end": "2026-12-19T07:59:00.000Z",
+  "badge": {
+   "set": "mega-man",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true
+ },
+ {
   "name": "Blastoise",
   "channel": "Just Chatting",
   "description": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
