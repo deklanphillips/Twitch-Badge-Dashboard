@@ -2760,6 +2760,46 @@
   }
  },
  {
+  "name": "ARC Duck",
+  "channel": "ARC Raiders",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the ARC Raiders category ",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-08T11:00:00.000Z",
+  "end": "2027-01-05T10:59:00.000Z",
+  "badge": {
+   "set": "arc-duck",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "ARC Raiders category",
+   "url": "https://www.twitch.tv/directory/category/arc-raiders"
+  }
+ },
+ {
+  "name": "ARC Logo",
+  "channel": "ARC Raiders",
+  "description": "This badge was earned by watching a streamer in the ARC Raiders category for 30 minutes",
+  "emoji": "✨",
+  "requirement": "Watch 30 minutes",
+  "start": "2026-12-08T11:00:00.000Z",
+  "end": "2027-01-05T10:59:00.000Z",
+  "badge": {
+   "set": "arc-logo",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "ARC Raiders category",
+   "url": "https://www.twitch.tv/directory/category/arc-raiders"
+  }
+ },
+ {
   "name": "Blastoise",
   "channel": "Just Chatting",
   "description": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
