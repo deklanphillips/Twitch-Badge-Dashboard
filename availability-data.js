@@ -13924,8 +13924,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-09T19:00Z",
+       "end": "2027-01-03T07:58Z",
        "subscription": true,
        "subscriptionGift": true,
        "bits": false,
@@ -14259,8 +14259,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-09T17:00Z",
+       "end": "2026-12-23T16:59Z",
        "subscription": true,
        "subscriptionGift": true,
        "bits": false,
@@ -14282,8 +14282,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-09T20:00Z",
+       "end": "2026-12-31T07:58Z",
        "subscription": true,
        "subscriptionGift": true,
        "bits": false,
@@ -14305,8 +14305,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-09T20:00Z",
+       "end": "2026-12-31T07:58Z",
        "subscription": false,
        "subscriptionGift": false,
        "bits": false,
@@ -14334,8 +14334,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-09T17:00Z",
+       "end": "2026-12-23T16:59Z",
        "subscription": false,
        "subscriptionGift": false,
        "bits": false,
@@ -14442,6 +14442,57 @@ const BADGE_AVAILABILITY = {
            "href": "https://www.twitch.tv/thegameawards"
          }
        ]
+     }
+   ]
+ },
+ "gold-recap": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-08T14:00Z",
+       "end": "2027-01-08T14:00Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
+     }
+   ]
+ },
+ "purple-recap": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-08T14:00Z",
+       "end": "2027-01-08T14:00Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
+     }
+   ]
+ },
+ "silver-recap": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-08T14:00Z",
+       "end": "2027-01-08T14:00Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
      }
    ]
  }
