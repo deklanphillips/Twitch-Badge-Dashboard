@@ -503,7 +503,10 @@
   "dnd-mimic",
   "dnd-red-dragon",
   "xenoflora",
-  "2026-gtws-finals---skyline"
+  "2026-gtws-finals---skyline",
+  "arc-duck",
+  "arc-logo",
+  "the-cube"
  ],
  "live": [
   "two-point-museum",
@@ -2143,6 +2146,46 @@
    "name": "2026 GTWS Finals - Skyline",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Gran Turismo 7 category during the 2026 Gran Turismo World Series Finals."
+  },
+  "set:apex-sigil": {
+   "id": "1579663140096839781",
+   "start": 1796752800000,
+   "end": 1797616740000,
+   "name": "Apex Sigil",
+   "requirement": "Watch 30 minutes",
+   "description": "This badge was earned by watching a streamer in the Apex Legends category for 30 minutes"
+  },
+  "set:predator-icon": {
+   "id": "1579663144291274772",
+   "start": 1796752800000,
+   "end": 1797616740000,
+   "name": "Predator Icon",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category"
+  },
+  "set:arc-duck": {
+   "id": "1579663148376527038",
+   "start": 1796727600000,
+   "end": 1799146740000,
+   "name": "ARC Duck",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the ARC Raiders category "
+  },
+  "set:arc-logo": {
+   "id": "1579663152918962289",
+   "start": 1796727600000,
+   "end": 1799146740000,
+   "name": "ARC Logo",
+   "requirement": "Watch 30 minutes",
+   "description": "This badge was earned by watching a streamer in the ARC Raiders category for 30 minutes"
+  },
+  "set:dragonwilds-prayer-icon": {
+   "id": "1579663157213794304",
+   "start": 1796731200000,
+   "end": 1797724740000,
+   "name": "Dragonwilds Prayer Icon",
+   "requirement": "Watch 60 minutes",
+   "description": "This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. "
   }
  }
 }
