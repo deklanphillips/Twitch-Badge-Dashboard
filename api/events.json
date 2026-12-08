@@ -2570,6 +2570,26 @@
   }
  },
  {
+  "name": "Apex Sigil",
+  "channel": "Apex Legends",
+  "description": "This badge was earned by watching a streamer in the Apex Legends category for 30 minutes",
+  "emoji": "✨",
+  "requirement": "Watch 30 minutes",
+  "start": "2026-12-08T18:00:00.000Z",
+  "end": "2026-12-18T17:59:00.000Z",
+  "badge": {
+   "set": "apex-sigil",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "Apex Legends category",
+   "url": "https://www.twitch.tv/directory/category/apex-legends"
+  }
+ },
+ {
   "name": "Clixmas",
   "channel": "Clix",
   "description": "This badge was earned by watching Clix during Clixmas!",
@@ -2587,6 +2607,26 @@
    "type": "category",
    "label": "Clix category",
    "url": "https://www.twitch.tv/directory/category/clix"
+  }
+ },
+ {
+  "name": "Predator Icon",
+  "channel": "Apex Legends",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-08T18:00:00.000Z",
+  "end": "2026-12-18T17:59:00.000Z",
+  "badge": {
+   "set": "predator-icon",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "Apex Legends category",
+   "url": "https://www.twitch.tv/directory/category/apex-legends"
   }
  },
  {
@@ -2754,6 +2794,19 @@
   "end": "2027-01-30T22:59:00.000Z",
   "badge": {
    "set": "charmeleon",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
+  "name": "Dragonwilds Prayer Icon",
+  "channel": "RuneScape: Dragonwilds",
+  "description": "This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. ",
+  "requirement": "Watch 60 minutes",
+  "start": "2026-12-08T12:00:00.000Z",
+  "end": "2026-12-19T23:59:00.000Z",
+  "badge": {
+   "set": "dragonwilds-prayer-icon",
    "version": "1"
   },
   "confirmed": true
