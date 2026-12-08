@@ -13712,8 +13712,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-08T18:00Z",
+       "end": "2026-12-18T17:59Z",
        "subscription": false,
        "subscriptionGift": false,
        "bits": false,
@@ -13758,13 +13758,13 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-08T12:00Z",
+       "end": "2026-12-19T23:59Z",
        "subscription": false,
        "subscriptionGift": false,
        "bits": false,
        "watch": true,
-       "watchMinutes": 0,
+       "watchMinutes": 60,
        "clip": false,
        "turbo": false,
        "twitchcon": false,
@@ -13901,8 +13901,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-08T18:00Z",
+       "end": "2026-12-18T17:59Z",
        "subscription": true,
        "subscriptionGift": true,
        "bits": false,
@@ -14371,6 +14371,75 @@ const BADGE_AVAILABILITY = {
          {
            "name": "Gran Turismo 7",
            "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "arc-duck": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-08T11:00Z",
+       "end": "2027-01-05T10:59Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "ARC Raiders",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "arc-logo": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-08T11:00Z",
+       "end": "2027-01-05T10:59Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 30,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "ARC Raiders",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "the-cube": {
+   "added": null,
+   "avail": [
+     {
+       "start": null,
+       "end": null,
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "channels": [
+         {
+           "name": "thegameawards",
+           "href": "https://www.twitch.tv/thegameawards"
          }
        ]
      }
