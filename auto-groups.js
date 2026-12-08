@@ -9,12 +9,15 @@ const AUTO_BADGE_GROUPS = {
   "festive-gift": "auto-1402f3e1",
   "festive-skull": "auto-1402f3e1",
   "gengar": "auto-e7b71db3",
+  "gold-recap": "auto-083c05d8",
   "haunter": "auto-e7b71db3",
   "ivysaur": "auto-4af09e92",
+  "purple-recap": "auto-083c05d8",
   "venusaur": "auto-4af09e92",
   "wartortle": "auto-c0cac201"
 };
 const AUTO_GROUP_LABELS = {
+  "auto-083c05d8": "Twitch Recap",
   "auto-1402f3e1": "Sea of Thieves",
   "auto-49ee8979": "Evolution for Charmander",
   "auto-4af09e92": "Evolution for Bulbasaur",
