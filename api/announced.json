@@ -686,7 +686,10 @@
   "arc-logo",
   "apex-sigil",
   "predator-icon",
-  "dragonwilds-prayer-icon"
+  "dragonwilds-prayer-icon",
+  "gold-recap",
+  "purple-recap",
+  "silver-recap"
  ],
  "emotes": [
   "emotesv2_09a0aeda7a6b4722b97429ddb591e028",
@@ -2191,6 +2194,70 @@
    "name": "Dragonwilds Prayer Icon",
    "requirement": "Watch 60 minutes",
    "description": "This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. "
+  },
+  "set:gold-recap": {
+   "id": "1580121648894451722",
+   "start": 1796738400000,
+   "end": 1799416800000,
+   "name": "Gold Recap",
+   "requirement": "Watch to earn",
+   "description": "This badge was earned by viewing your 2026 Twitch Recap and watching even more streams. Legendary!"
+  },
+  "set:purple-recap": {
+   "id": "1580121653680152676",
+   "start": 1796738400000,
+   "end": 1799416800000,
+   "name": "Purple Recap",
+   "requirement": "Watch to earn",
+   "description": "This badge was earned by viewing your 2026 Twitch Recap and watching streams."
+  },
+  "set:rustmas-2026": {
+   "id": "1580121658176315512",
+   "start": 1796842800000,
+   "end": 1798963080000,
+   "name": "Rustmas 2026",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Rust category during Rustmas 2026"
+  },
+  "set:brysko": {
+   "id": "1580121663679365120",
+   "start": 1796835600000,
+   "end": 1798045140000,
+   "name": "Brysko",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a Warframe streamer during the launch of Warframe: Tau."
+  },
+  "set:dnd-mimic": {
+   "id": "1580121667353706567",
+   "start": 1796846400000,
+   "end": 1798703880000,
+   "name": "D&D Mimic",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a Dungeons & Dragons creator during the launch of D&D Dungeon Masters: Heroes of Baldur's Gate!"
+  },
+  "set:dnd-red-dragon": {
+   "id": "1580121700773924985",
+   "start": 1796846400000,
+   "end": 1798703880000,
+   "name": "D&D Red Dragon",
+   "requirement": "Watch 30 minutes",
+   "description": "This badge was earned by watching 30 minutes on the /dnd channel during D&D Dungeon Masters: Heroes of Baldur's Gate!"
+  },
+  "set:xenoflora": {
+   "id": "1580121751193657404",
+   "start": 1796835600000,
+   "end": 1798045140000,
+   "name": "Xenoflora",
+   "requirement": "Watch 30 minutes",
+   "description": "This badge was earned by watching 30 minutes of a Warframe streamer during the launch of Warframe: Tau."
+  },
+  "set:silver-recap": {
+   "id": "1580121801445478461",
+   "start": 1796738400000,
+   "end": 1799416800000,
+   "name": "Silver Recap",
+   "requirement": "See badge page",
+   "description": "This badge was earned by checking out your 2026 Twitch Recap."
   }
  }
 }
