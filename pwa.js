@@ -49,38 +49,55 @@ var ONESIGNAL_APP_ID = "04dcaa9b-4ff8-4075-b015-7999b9f86e03";
   }
 
   // ---------- Push (OneSignal) ----------
-  if (ONESIGNAL_APP_ID) {
-    var s = document.createElement("script");
-    s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
-    s.defer = true;
-    document.head.appendChild(s);
+  // The OneSignal SDK is loaded only when it's needed: for visitors who already
+  // allowed notifications (to keep their subscription healthy) or the moment
+  // someone taps "Get Live Alerts". Everyone else loads nothing from OneSignal,
+  // so no third-party storage happens before a visitor opts in.
+  var permission = "Notification" in window ? Notification.permission : "unsupported";
+  var oneSignalReady = null;
 
-    window.OneSignalDeferred = window.OneSignalDeferred || [];
-    window.OneSignalDeferred.push(async function (OneSignal) {
-      await OneSignal.init({
-        appId: ONESIGNAL_APP_ID,
-        safari_web_id: "web.onesignal.auto.6a162863-2269-421e-a6d3-46e81aa6d2f4",
-        allowLocalhostAsSecureOrigin: true,
+  function loadOneSignal() {
+    if (oneSignalReady) return oneSignalReady;
+    oneSignalReady = new Promise(function (resolve) {
+      window.OneSignalDeferred = window.OneSignalDeferred || [];
+      window.OneSignalDeferred.push(async function (OneSignal) {
+        await OneSignal.init({
+          appId: ONESIGNAL_APP_ID,
+          safari_web_id: "web.onesignal.auto.6a162863-2269-421e-a6d3-46e81aa6d2f4",
+          allowLocalhostAsSecureOrigin: true,
+        });
+        resolve(OneSignal);
       });
-      if (!notifyBtn) return;
-
-      function refresh() {
-        var subscribed = OneSignal.Notifications.permission === true;
-        // Only show the alerts button where push actually works, and only until
-        // the user has subscribed.
-        notifyBtn.hidden = !pushUsableHere || subscribed;
-      }
-      refresh();
-
-      notifyBtn.addEventListener("click", async function () {
-        await OneSignal.Notifications.requestPermission();
-        try { await OneSignal.User.PushSubscription.optIn(); } catch (e) {}
-        refresh();
-      });
+      var s = document.createElement("script");
+      s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+      s.defer = true;
+      document.head.appendChild(s);
     });
+    return oneSignalReady;
+  }
+
+  if (permission === "granted") {
+    // Already subscribed: OneSignal's worker (which also does offline caching)
+    // stays in charge. Load the SDK quietly in the background.
+    loadOneSignal();
   } else if ("serviceWorker" in navigator) {
+    // Not subscribed: our own caching-only worker keeps the PWA installable
+    // and offline-capable without involving OneSignal.
     window.addEventListener("load", function () {
       navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+
+  if (notifyBtn) {
+    // Offer alerts only where push works and the visitor hasn't decided yet.
+    notifyBtn.hidden = !pushUsableHere || permission !== "default";
+    notifyBtn.addEventListener("click", async function () {
+      notifyBtn.disabled = true;
+      var OneSignal = await loadOneSignal();
+      await OneSignal.Notifications.requestPermission();
+      try { await OneSignal.User.PushSubscription.optIn(); } catch (e) {}
+      notifyBtn.hidden = OneSignal.Notifications.permission === true;
+      notifyBtn.disabled = false;
     });
   }
 })();
