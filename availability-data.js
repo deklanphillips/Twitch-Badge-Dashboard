@@ -14426,16 +14426,22 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-10T06:00Z",
+       "end": "2026-12-12T07:59Z",
        "subscription": false,
        "subscriptionGift": false,
        "bits": false,
        "watch": true,
-       "watchMinutes": 0,
+       "watchMinutes": 45,
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "categories": [
+         {
+           "name": "The Game Awards",
+           "href": ""
+         }
+       ],
        "channels": [
          {
            "name": "thegameawards",
