@@ -13804,8 +13804,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-11T10:00Z",
+       "end": "2026-12-30T09:59Z",
        "subscription": true,
        "subscriptionGift": true,
        "bits": false,
@@ -13827,8 +13827,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-11T10:00Z",
+       "end": "2026-12-30T09:59Z",
        "subscription": true,
        "subscriptionGift": true,
        "bits": false,
@@ -14426,8 +14426,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": "2026-12-10T06:00Z",
-       "end": "2026-12-12T07:59Z",
+       "start": "2026-12-11T00:30Z",
+       "end": "2026-12-11T04:29Z",
        "subscription": false,
        "subscriptionGift": false,
        "bits": false,
