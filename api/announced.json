@@ -2272,6 +2272,22 @@
    "name": "The CUBE",
    "requirement": "Watch to earn",
    "description": "This badge was earned by watching The Game Awards 2026!"
+  },
+  "set:festive-gift": {
+   "id": "1580634619420876838",
+   "start": 1796983200000,
+   "end": 1798624740000,
+   "name": "Festive Gift",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving."
+  },
+  "set:festive-skull": {
+   "id": "1580634624307240980",
+   "start": 1796983200000,
+   "end": 1798624740000,
+   "name": "Festive Skull",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving."
   }
  }
 }
