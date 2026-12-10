@@ -540,7 +540,9 @@ a.badge-tile {
 }
 
 a.badge-tile:hover { transform: translateY(-3px); border-color: var(--purple); }
-a.badge-tile[hidden] { display: none; }
+/* The hidden attribute must always win over component display rules (e.g.
+   .social-card { display: flex }), or JS that hides elements has no effect. */
+[hidden] { display: none !important; }
 
 /* Home preview panels */
 .preview-panel {
