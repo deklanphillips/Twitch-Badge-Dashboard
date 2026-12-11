@@ -3128,5 +3128,50 @@
    "label": "The Game Awards 2026 category",
    "url": "https://www.twitch.tv/directory/category/the-game-awards-2026"
   }
+ },
+ {
+  "name": "Epic Gifter 2026",
+  "channel": "Twitch",
+  "description": "This badge was earned by reaching Level 1 on a streamer’s Gifting Counter during Bonus Round 2026.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-11T04:05:20Z",
+  "end": null,
+  "badge": {
+   "set": "epic-gifter-2026",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false
+ },
+ {
+  "name": "Ultimate Gifter 2026",
+  "channel": "Twitch",
+  "description": "This badge was earned by reaching Level 9 on a streamer’s Gifting Counter during Bonus Round 2026.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-11T04:05:20Z",
+  "end": null,
+  "badge": {
+   "set": "ultimate-gifter-2026",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false
+ },
+ {
+  "name": "Ultra Gifter 2026",
+  "channel": "Twitch",
+  "description": "This badge was earned by reaching Level 6 on a streamer’s Gifting Counter during Bonus Round 2026.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-11T04:05:20Z",
+  "end": null,
+  "badge": {
+   "set": "ultra-gifter-2026",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": false
  }
 ]
