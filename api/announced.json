@@ -506,7 +506,10 @@
   "2026-gtws-finals---skyline",
   "arc-duck",
   "arc-logo",
-  "the-cube"
+  "the-cube",
+  "epic-gifter-2026",
+  "ultimate-gifter-2026",
+  "ultra-gifter-2026"
  ],
  "live": [
   "two-point-museum",
@@ -2267,8 +2270,8 @@
   },
   "set:the-cube": {
    "id": "1580538888605405204",
-   "start": 1796882400000,
-   "end": 1797062340000,
+   "start": 1796949000000,
+   "end": 1796963340000,
    "name": "The CUBE",
    "requirement": "Watch to earn",
    "description": "This badge was earned by watching The Game Awards 2026!"
