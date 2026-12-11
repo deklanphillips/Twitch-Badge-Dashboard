@@ -13781,8 +13781,8 @@ const BADGE_AVAILABILITY = {
    "added": null,
    "avail": [
      {
-       "start": null,
-       "end": null,
+       "start": "2026-12-11T15:00Z",
+       "end": "2026-12-25T14:59Z",
        "subscription": false,
        "subscriptionGift": false,
        "bits": false,
@@ -14499,6 +14499,969 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false
+     }
+   ]
+ },
+ "empoleon": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-10T18:00Z",
+       "end": "2027-03-02T06:00Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Pokémon FireRed/LeafGreen",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Pokopia",
+           "href": ""
+         },
+         {
+           "name": "Pokémon GO",
+           "href": ""
+         },
+         {
+           "name": "Pokémon UNITE",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Champions",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Legends: Z-A",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Scarlet/Violet",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Pocket",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Live",
+           "href": ""
+         },
+         {
+           "name": "Pokémon: Diamond/Pearl",
+           "href": ""
+         },
+         {
+           "name": "Just Chatting",
+           "href": ""
+         },
+         {
+           "name": "Sports",
+           "href": ""
+         },
+         {
+           "name": "DJs",
+           "href": ""
+         },
+         {
+           "name": "Music",
+           "href": ""
+         },
+         {
+           "name": "Art",
+           "href": ""
+         },
+         {
+           "name": "Special Events",
+           "href": ""
+         },
+         {
+           "name": "Talk Shows & Podcasts",
+           "href": ""
+         },
+         {
+           "name": "Co-working & Studying",
+           "href": ""
+         },
+         {
+           "name": "Makers & Crafting",
+           "href": ""
+         },
+         {
+           "name": "Trading Cards & Collectibles",
+           "href": ""
+         },
+         {
+           "name": "Animals, Aquariums, and Zoos",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "golduck": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-10T18:00Z",
+       "end": "2027-03-02T06:00Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Pokémon FireRed/LeafGreen",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Pokopia",
+           "href": ""
+         },
+         {
+           "name": "Pokémon UNITE",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Champions",
+           "href": ""
+         },
+         {
+           "name": "Pokémon GO",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Legends: Z-A",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Scarlet/Violet",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Pocket",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Live",
+           "href": ""
+         },
+         {
+           "name": "Pokémon: Diamond/Pearl",
+           "href": ""
+         },
+         {
+           "name": "Just Chatting",
+           "href": ""
+         },
+         {
+           "name": "DJs",
+           "href": ""
+         },
+         {
+           "name": "Art",
+           "href": ""
+         },
+         {
+           "name": "Sports",
+           "href": ""
+         },
+         {
+           "name": "Talk Shows & Podcasts",
+           "href": ""
+         },
+         {
+           "name": "Special Events",
+           "href": ""
+         },
+         {
+           "name": "Music",
+           "href": ""
+         },
+         {
+           "name": "Animals, Aquariums, and Zoos",
+           "href": ""
+         },
+         {
+           "name": "Co-working & Studying",
+           "href": ""
+         },
+         {
+           "name": "Makers & Crafting",
+           "href": ""
+         },
+         {
+           "name": "Trading Cards & Collectibles",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "munchlax": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-10T18:00Z",
+       "end": "2027-01-31T06:00Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Pokémon FireRed/LeafGreen",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Pokopia",
+           "href": ""
+         },
+         {
+           "name": "Pokémon UNITE",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Champions",
+           "href": ""
+         },
+         {
+           "name": "Pokémon GO",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Legends: Z-A",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Scarlet/Violet",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Pocket",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Live",
+           "href": ""
+         },
+         {
+           "name": "Pokémon: Diamond/Pearl",
+           "href": ""
+         },
+         {
+           "name": "Just Chatting",
+           "href": ""
+         },
+         {
+           "name": "DJs",
+           "href": ""
+         },
+         {
+           "name": "Special Events",
+           "href": ""
+         },
+         {
+           "name": "Art",
+           "href": ""
+         },
+         {
+           "name": "Sports",
+           "href": ""
+         },
+         {
+           "name": "Music",
+           "href": ""
+         },
+         {
+           "name": "Talk Shows & Podcasts",
+           "href": ""
+         },
+         {
+           "name": "Animals, Aquariums, and Zoos",
+           "href": ""
+         },
+         {
+           "name": "Co-working & Studying",
+           "href": ""
+         },
+         {
+           "name": "Makers & Crafting",
+           "href": ""
+         },
+         {
+           "name": "Trading Cards & Collectibles",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "piplup": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-10T18:00Z",
+       "end": "2027-01-01T06:00Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Pokémon FireRed/LeafGreen",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Pokopia",
+           "href": ""
+         },
+         {
+           "name": "Pokémon UNITE",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Champions",
+           "href": ""
+         },
+         {
+           "name": "Pokémon GO",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Legends: Z-A",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Scarlet/Violet",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Pocket",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Live",
+           "href": ""
+         },
+         {
+           "name": "Pokémon: Diamond/Pearl",
+           "href": ""
+         },
+         {
+           "name": "Just Chatting",
+           "href": ""
+         },
+         {
+           "name": "DJs",
+           "href": ""
+         },
+         {
+           "name": "Art",
+           "href": ""
+         },
+         {
+           "name": "Special Events",
+           "href": ""
+         },
+         {
+           "name": "Sports",
+           "href": ""
+         },
+         {
+           "name": "Music",
+           "href": ""
+         },
+         {
+           "name": "Talk Shows & Podcasts",
+           "href": ""
+         },
+         {
+           "name": "Animals, Aquariums, and Zoos",
+           "href": ""
+         },
+         {
+           "name": "Co-working & Studying",
+           "href": ""
+         },
+         {
+           "name": "Makers & Crafting",
+           "href": ""
+         },
+         {
+           "name": "Trading Cards & Collectibles",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "prinplup": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-10T18:00Z",
+       "end": "2027-03-02T06:00Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Pokémon FireRed/LeafGreen",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Pokopia",
+           "href": ""
+         },
+         {
+           "name": "Pokémon UNITE",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Champions",
+           "href": ""
+         },
+         {
+           "name": "Pokémon GO",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Legends: Z-A",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Scarlet/Violet",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Pocket",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Live",
+           "href": ""
+         },
+         {
+           "name": "Just Chatting",
+           "href": ""
+         },
+         {
+           "name": "DJs",
+           "href": ""
+         },
+         {
+           "name": "Art",
+           "href": ""
+         },
+         {
+           "name": "Special Events",
+           "href": ""
+         },
+         {
+           "name": "Sports",
+           "href": ""
+         },
+         {
+           "name": "Music",
+           "href": ""
+         },
+         {
+           "name": "Talk Shows & Podcasts",
+           "href": ""
+         },
+         {
+           "name": "Animals, Aquariums, and Zoos",
+           "href": ""
+         },
+         {
+           "name": "Co-working & Studying",
+           "href": ""
+         },
+         {
+           "name": "Makers & Crafting",
+           "href": ""
+         },
+         {
+           "name": "Trading Cards & Collectibles",
+           "href": ""
+         },
+         {
+           "name": "Pokémon: Diamond/Pearl",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "psyduck": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-10T18:00Z",
+       "end": "2027-01-31T06:00Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Pokémon FireRed/LeafGreen",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Pokopia",
+           "href": ""
+         },
+         {
+           "name": "Pokémon UNITE",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Champions",
+           "href": ""
+         },
+         {
+           "name": "Pokémon GO",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Legends: Z-A",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Scarlet/Violet",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Pocket",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Live",
+           "href": ""
+         },
+         {
+           "name": "Pokémon: Diamond/Pearl",
+           "href": ""
+         },
+         {
+           "name": "Just Chatting",
+           "href": ""
+         },
+         {
+           "name": "DJs",
+           "href": ""
+         },
+         {
+           "name": "Art",
+           "href": ""
+         },
+         {
+           "name": "Special Events",
+           "href": ""
+         },
+         {
+           "name": "Sports",
+           "href": ""
+         },
+         {
+           "name": "Music",
+           "href": ""
+         },
+         {
+           "name": "Talk Shows & Podcasts",
+           "href": ""
+         },
+         {
+           "name": "Animals, Aquariums, and Zoos",
+           "href": ""
+         },
+         {
+           "name": "Co-working & Studying",
+           "href": ""
+         },
+         {
+           "name": "Makers & Crafting",
+           "href": ""
+         },
+         {
+           "name": "Trading Cards & Collectibles",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "slowbro": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-10T18:00Z",
+       "end": "2027-03-02T06:00Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Pokémon FireRed/LeafGreen",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Pokopia",
+           "href": ""
+         },
+         {
+           "name": "Pokémon UNITE",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Champions",
+           "href": ""
+         },
+         {
+           "name": "Pokémon GO",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Legends: Z-A",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Pocket",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Scarlet/Violet",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Live",
+           "href": ""
+         },
+         {
+           "name": "Pokémon: Diamond/Pearl",
+           "href": ""
+         },
+         {
+           "name": "Just Chatting",
+           "href": ""
+         },
+         {
+           "name": "DJs",
+           "href": ""
+         },
+         {
+           "name": "Art",
+           "href": ""
+         },
+         {
+           "name": "Special Events",
+           "href": ""
+         },
+         {
+           "name": "Sports",
+           "href": ""
+         },
+         {
+           "name": "Music",
+           "href": ""
+         },
+         {
+           "name": "Talk Shows & Podcasts",
+           "href": ""
+         },
+         {
+           "name": "Animals, Aquariums, and Zoos",
+           "href": ""
+         },
+         {
+           "name": "Co-working & Studying",
+           "href": ""
+         },
+         {
+           "name": "Makers & Crafting",
+           "href": ""
+         },
+         {
+           "name": "Trading Cards & Collectibles",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "slowpoke": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-10T18:00Z",
+       "end": "2027-01-31T06:00Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Pokémon FireRed/LeafGreen",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Pokopia",
+           "href": ""
+         },
+         {
+           "name": "Pokémon UNITE",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Champions",
+           "href": ""
+         },
+         {
+           "name": "Pokémon GO",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Legends: Z-A",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Scarlet/Violet",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Pocket",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Live",
+           "href": ""
+         },
+         {
+           "name": "Pokémon: Diamond/Pearl",
+           "href": ""
+         },
+         {
+           "name": "Just Chatting",
+           "href": ""
+         },
+         {
+           "name": "DJs",
+           "href": ""
+         },
+         {
+           "name": "Art",
+           "href": ""
+         },
+         {
+           "name": "Special Events",
+           "href": ""
+         },
+         {
+           "name": "Sports",
+           "href": ""
+         },
+         {
+           "name": "Music",
+           "href": ""
+         },
+         {
+           "name": "Talk Shows & Podcasts",
+           "href": ""
+         },
+         {
+           "name": "Animals, Aquariums, and Zoos",
+           "href": ""
+         },
+         {
+           "name": "Co-working & Studying",
+           "href": ""
+         },
+         {
+           "name": "Makers & Crafting",
+           "href": ""
+         },
+         {
+           "name": "Trading Cards & Collectibles",
+           "href": ""
+         }
+       ]
+     }
+   ]
+ },
+ "snorlax": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-10T18:00Z",
+       "end": "2027-03-02T06:00Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 20,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Pokémon FireRed/LeafGreen",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Pokopia",
+           "href": ""
+         },
+         {
+           "name": "Pokémon UNITE",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Champions",
+           "href": ""
+         },
+         {
+           "name": "Pokémon GO",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Legends: Z-A",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Scarlet/Violet",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Pocket",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game Live",
+           "href": ""
+         },
+         {
+           "name": "Pokémon: Diamond/Pearl",
+           "href": ""
+         },
+         {
+           "name": "Just Chatting",
+           "href": ""
+         },
+         {
+           "name": "DJs",
+           "href": ""
+         },
+         {
+           "name": "Art",
+           "href": ""
+         },
+         {
+           "name": "Special Events",
+           "href": ""
+         },
+         {
+           "name": "Sports",
+           "href": ""
+         },
+         {
+           "name": "Music",
+           "href": ""
+         },
+         {
+           "name": "Talk Shows & Podcasts",
+           "href": ""
+         },
+         {
+           "name": "Animals, Aquariums, and Zoos",
+           "href": ""
+         },
+         {
+           "name": "Co-working & Studying",
+           "href": ""
+         },
+         {
+           "name": "Makers & Crafting",
+           "href": ""
+         },
+         {
+           "name": "Trading Cards & Collectibles",
+           "href": ""
+         },
+         {
+           "name": "Pokémon Trading Card Game",
+           "href": ""
+         }
+       ]
      }
    ]
  }
