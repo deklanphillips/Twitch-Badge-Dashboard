@@ -698,7 +698,19 @@
   "dnd-mimic",
   "dnd-red-dragon",
   "xenoflora",
-  "the-cube"
+  "the-cube",
+  "extractionin",
+  "festive-gift",
+  "festive-skull",
+  "empoleon",
+  "golduck",
+  "munchlax",
+  "piplup",
+  "prinplup",
+  "psyduck",
+  "slowbro",
+  "slowpoke",
+  "snorlax"
  ],
  "emotes": [
   "emotesv2_09a0aeda7a6b4722b97429ddb591e028",
@@ -2291,6 +2303,86 @@
    "name": "Festive Skull",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving."
+  },
+  "set:extractionin": {
+   "id": "1581055358271488080",
+   "start": 1797001200000,
+   "end": 1798210740000,
+   "name": "Extraction_in",
+   "requirement": "Watch to earn",
+   "description": "Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \"Extraction_in\" chat badge!"
+  },
+  "set:empoleon": {
+   "id": "1581055362579038359",
+   "start": 1796925600000,
+   "end": 1803967200000,
+   "name": "Empoleon",
+   "requirement": "Watch 20 minutes",
+   "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+  },
+  "set:golduck": {
+   "id": "1581055368719634483",
+   "start": 1796925600000,
+   "end": 1803967200000,
+   "name": "Golduck",
+   "requirement": "Watch 20 minutes",
+   "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+  },
+  "set:munchlax": {
+   "id": "1581055373253804225",
+   "start": 1796925600000,
+   "end": 1801375200000,
+   "name": "Munchlax",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+  },
+  "set:piplup": {
+   "id": "1581055376621838388",
+   "start": 1796925600000,
+   "end": 1798783200000,
+   "name": "Piplup",
+   "requirement": "Watch 20 minutes",
+   "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+  },
+  "set:prinplup": {
+   "id": "1581055410419400714",
+   "start": 1796925600000,
+   "end": 1803967200000,
+   "name": "Prinplup",
+   "requirement": "Watch 20 minutes",
+   "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+  },
+  "set:psyduck": {
+   "id": "1581055460671496342",
+   "start": 1796925600000,
+   "end": 1801375200000,
+   "name": "Psyduck",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+  },
+  "set:slowbro": {
+   "id": "1581055511066050730",
+   "start": 1796925600000,
+   "end": 1803967200000,
+   "name": "Slowbro",
+   "requirement": "Watch 20 minutes",
+   "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+  },
+  "set:slowpoke": {
+   "id": "1581055561301237935",
+   "start": 1796925600000,
+   "end": 1801375200000,
+   "name": "Slowpoke",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+  },
+  "set:snorlax": {
+   "id": "1581055612484063384",
+   "start": 1796925600000,
+   "end": 1803967200000,
+   "name": "Snorlax",
+   "requirement": "Watch 20 minutes",
+   "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
   }
  }
 }
