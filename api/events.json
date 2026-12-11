@@ -2610,6 +2610,26 @@
   }
  },
  {
+  "name": "Extraction_in",
+  "channel": "EFT",
+  "description": "Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \"Extraction_in\" chat badge!",
+  "emoji": "✨",
+  "requirement": "Watch to earn",
+  "start": "2026-12-11T15:00:00.000Z",
+  "end": "2026-12-25T14:59:00.000Z",
+  "badge": {
+   "set": "extractionin",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "EFT category",
+   "url": "https://www.twitch.tv/directory/category/eft"
+  }
+ },
+ {
   "name": "Festive Gift",
   "channel": "Sea of Thieves",
   "description": "This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving.",
@@ -3047,6 +3067,19 @@
   "confirmed": true
  },
  {
+  "name": "Empoleon",
+  "channel": "Pokémon FireRed/LeafGreen",
+  "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+  "requirement": "Watch 20 minutes",
+  "start": "2026-12-10T18:00:00.000Z",
+  "end": "2027-03-02T06:00:00.000Z",
+  "badge": {
+   "set": "empoleon",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
   "name": "Gengar",
   "channel": "Just Chatting",
   "description": "This badge was earned by evolving the Night Out 2026 Haunter badge.",
@@ -3099,6 +3132,19 @@
   "confirmed": true
  },
  {
+  "name": "Golduck",
+  "channel": "Pokémon FireRed/LeafGreen",
+  "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+  "requirement": "Watch 20 minutes",
+  "start": "2026-12-10T18:00:00.000Z",
+  "end": "2027-03-02T06:00:00.000Z",
+  "badge": {
+   "set": "golduck",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
   "name": "Haunter",
   "channel": "Just Chatting",
   "description": "This badge was earned by evolving the Night Out 2026 Gastly badge.",
@@ -3125,6 +3171,19 @@
   "confirmed": true
  },
  {
+  "name": "Munchlax",
+  "channel": "Pokémon FireRed/LeafGreen",
+  "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-10T18:00:00.000Z",
+  "end": "2027-01-31T06:00:00.000Z",
+  "badge": {
+   "set": "munchlax",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
   "name": "Pikachu",
   "channel": "Just Chatting",
   "description": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
@@ -3138,6 +3197,45 @@
   "confirmed": true
  },
  {
+  "name": "Piplup",
+  "channel": "Pokémon FireRed/LeafGreen",
+  "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+  "requirement": "Watch 20 minutes",
+  "start": "2026-12-10T18:00:00.000Z",
+  "end": "2027-01-01T06:00:00.000Z",
+  "badge": {
+   "set": "piplup",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
+  "name": "Prinplup",
+  "channel": "Pokémon FireRed/LeafGreen",
+  "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+  "requirement": "Watch 20 minutes",
+  "start": "2026-12-10T18:00:00.000Z",
+  "end": "2027-03-02T06:00:00.000Z",
+  "badge": {
+   "set": "prinplup",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
+  "name": "Psyduck",
+  "channel": "Pokémon FireRed/LeafGreen",
+  "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-10T18:00:00.000Z",
+  "end": "2027-01-31T06:00:00.000Z",
+  "badge": {
+   "set": "psyduck",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
   "name": "Silver Recap",
   "channel": "Twitch",
   "description": "This badge was earned by checking out your 2026 Twitch Recap.",
@@ -3146,6 +3244,45 @@
   "end": "2027-01-08T14:00:00.000Z",
   "badge": {
    "set": "silver-recap",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
+  "name": "Slowbro",
+  "channel": "Pokémon FireRed/LeafGreen",
+  "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+  "requirement": "Watch 20 minutes",
+  "start": "2026-12-10T18:00:00.000Z",
+  "end": "2027-03-02T06:00:00.000Z",
+  "badge": {
+   "set": "slowbro",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
+  "name": "Slowpoke",
+  "channel": "Pokémon FireRed/LeafGreen",
+  "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-10T18:00:00.000Z",
+  "end": "2027-01-31T06:00:00.000Z",
+  "badge": {
+   "set": "slowpoke",
+   "version": "1"
+  },
+  "confirmed": true
+ },
+ {
+  "name": "Snorlax",
+  "channel": "Pokémon FireRed/LeafGreen",
+  "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+  "requirement": "Watch 20 minutes",
+  "start": "2026-12-10T18:00:00.000Z",
+  "end": "2027-03-02T06:00:00.000Z",
+  "badge": {
+   "set": "snorlax",
    "version": "1"
   },
   "confirmed": true

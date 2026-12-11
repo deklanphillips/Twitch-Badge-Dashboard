@@ -6,12 +6,15 @@ const AUTO_BADGE_GROUPS = {
   "blastoise": "auto-c0cac201",
   "charizard": "auto-49ee8979",
   "charmeleon": "auto-49ee8979",
+  "empoleon": "auto-22be10db",
   "festive-gift": "auto-1402f3e1",
   "festive-skull": "auto-1402f3e1",
   "gengar": "auto-e7b71db3",
   "gold-recap": "auto-083c05d8",
   "haunter": "auto-e7b71db3",
   "ivysaur": "auto-4af09e92",
+  "piplup": "auto-22be10db",
+  "prinplup": "auto-22be10db",
   "purple-recap": "auto-083c05d8",
   "venusaur": "auto-4af09e92",
   "wartortle": "auto-c0cac201"
@@ -19,6 +22,7 @@ const AUTO_BADGE_GROUPS = {
 const AUTO_GROUP_LABELS = {
   "auto-083c05d8": "Twitch Recap",
   "auto-1402f3e1": "Sea of Thieves",
+  "auto-22be10db": "Piplup & evolutions",
   "auto-49ee8979": "Evolution for Charmander",
   "auto-4af09e92": "Evolution for Bulbasaur",
   "auto-c0cac201": "Evolution for Squirtle",
