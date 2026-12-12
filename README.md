@@ -1,39 +1,15 @@
-# Twitch-Badge-Dashboard
+# BadgeDrops
 
-A dark-themed dashboard for tracking Twitch badge drop events, plus a live
-badge browser powered by the official Twitch API.
+**[badgedrops.com](https://badgedrops.com)** tracks Twitch global badges, emotes and badge drop events, and shows which badges are live now, what's coming up, and how to earn each one.
 
-## Pages
+- **Events:** a live timeline of current and upcoming badge drops
+- **Badges & Emotes:** every Twitch global badge and emote, with details on how to earn them
+- **Alerts:** get notified when a badge goes live, on the web or in our [Discord](https://discord.gg/GMNTMfBBdf)
 
-- **Events** (`index.html`) — curated badge drop events with live/upcoming/ended
-  status, search, and countdowns. Twitch has no public API for upcoming badge
-  events, so this list is hand-maintained in `data.js`.
-- **Badges** (`badges.html`) — real badge data and images fetched live from the
-  Twitch Helix API: all global badges, or any channel's badges by name.
+Made by [DMO](https://www.twitch.tv/RealDMOO).
 
-## Connect to Twitch
+BadgeDrops is an independent fan project and is not affiliated with, endorsed by, or sponsored by Twitch Interactive, Inc. Twitch names, badges, emotes and imagery belong to their respective owners.
 
-1. Go to <https://dev.twitch.tv/console/apps> and click **Register Your Application**
-   (you'll need a Twitch account with two-factor auth enabled).
-2. Name it anything, set the OAuth Redirect URL to `http://localhost`, and pick
-   any category. Save, then copy the **Client ID** and generate a **Client Secret**.
-3. Run the server with those credentials (Node 18+ required):
+---
 
-   ```sh
-   TWITCH_CLIENT_ID=your_client_id TWITCH_CLIENT_SECRET=your_secret node server.js
-   ```
-
-4. Open <http://localhost:3000> and click the **Badges** tab.
-
-The secret stays on the server — the browser only talks to `/api/badges/*`,
-which the server proxies to Twitch with a cached app access token.
-
-## Run without Twitch credentials
-
-The Events page works with no setup at all — open `index.html` directly or run
-`node server.js` (the Badges page will show a "not connected" message).
-
-## Add events
-
-Edit `data.js` — each event has a name, channel, description, requirement,
-emoji (placeholder badge art), and ISO start/end dates.
+© 2026 BadgeDrops Team. All rights reserved. This repository is public for transparency only; the code is not licensed for reuse or redistribution.
