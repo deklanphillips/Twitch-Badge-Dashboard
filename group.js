@@ -73,7 +73,7 @@ async function load() {
       (typeof GROUP_LABELS !== "undefined" && GROUP_LABELS[groupId]) ||
       (typeof AUTO_GROUP_LABELS !== "undefined" && AUTO_GROUP_LABELS[groupId]) ||
       (autoEvents.find((e) => e.group === groupId) || {}).groupLabel || groupId;
-    document.title = `${label} — Twitch Badge Dashboard`;
+    document.title = `${label} — BadgeDrops`;
     breadcrumb.textContent = `HOME / EVENTS / ${label.toUpperCase()}`;
     document.getElementById("groupHeading").textContent = label;
 

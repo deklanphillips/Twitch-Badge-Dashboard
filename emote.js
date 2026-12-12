@@ -37,7 +37,7 @@ async function load() {
     if (!emote) throw new Error(`Emote "${emoteId}" not found.`);
 
     breadcrumb.textContent = `HOME / TWITCH / GLOBAL-EMOTES / ${emote.name.toUpperCase()}`;
-    document.title = `${emote.name} — Twitch Badge Dashboard`;
+    document.title = `${emote.name} — BadgeDrops`;
 
     const sizePreviews = document.getElementById("sizePreviews");
     for (const [label, url] of [

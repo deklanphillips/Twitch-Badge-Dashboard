@@ -76,7 +76,7 @@ async function load() {
     if (!version) throw new Error(`Version "${versionId}" not found in set "${setId}".`);
 
     breadcrumb.textContent = `HOME / TWITCH / GLOBAL-BADGES / ${setId.toUpperCase()} / ${versionId}`;
-    document.title = `${version.title || setId} — Twitch Badge Dashboard`;
+    document.title = `${version.title || setId} — BadgeDrops`;
 
     // Auto-detected events carry confirmed dates for badges that aren't in the
     // imported availability data (e.g. EWC, campaign badges). Build an
