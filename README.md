@@ -6,7 +6,7 @@
 - **Badges & Emotes:** every Twitch global badge and emote, with details on how to earn them
 - **Alerts:** get notified when a badge goes live, on the web or in our [Discord](https://discord.gg/GMNTMfBBdf)
 
-Made by [DMO](https://www.twitch.tv/RealDMOO).
+Made by [DMO](https://www.twitch.tv/officialdmo).
 
 BadgeDrops is an independent fan project and is not affiliated with, endorsed by, or sponsored by Twitch Interactive, Inc. Twitch names, badges, emotes and imagery belong to their respective owners.
 
