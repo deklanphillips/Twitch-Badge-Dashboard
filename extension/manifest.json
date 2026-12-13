@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "BadgeDrops",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Get notified when Twitch badges go live or new global badges and emotes are added, and track which badges you own.",
   "homepage_url": "https://badgedrops.com",
   "icons": {

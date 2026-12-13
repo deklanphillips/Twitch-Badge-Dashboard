@@ -3,8 +3,15 @@ import { SITE, isLive, badgeUrl } from "./logic.js";
 const DEFAULTS = { notifyLive: true, notifyBadges: true, notifyEmotes: true };
 const SYNC_URL = "https://www.twitch.tv/popout/officialdmo/chat?bdsync=1";
 
-// One download of the global badge list, shared by the Live and My badges tabs.
+// One download each of the badge list and drop schedule, shared by the tabs.
 const badgesPromise = fetch(`${SITE}/api/global-badges.json`, { cache: "no-store" }).then((r) => r.json());
+const eventsPromise = fetch(`${SITE}/api/events.json`, { cache: "no-store" }).then((r) => r.json());
+
+// Badges a regular viewer can earn at any time, outside any drop.
+const EARN_ANYTIME = new Set([
+  "bits", "sub-gifter", "sub-gift-leader", "bits-leader", "subscriber", "premium", "turbo",
+  "predictions", "glhf-pledge", "no_audio", "no_video", "broadcaster", "moderator", "vip",
+]);
 
 // ---- Tabs ----
 const tabs = [...document.querySelectorAll(".tab")];
@@ -33,10 +40,7 @@ async function loadLive() {
   const status = document.getElementById("liveStatus");
   const list = document.getElementById("liveList");
   try {
-    const [events, badges] = await Promise.all([
-      fetch(`${SITE}/api/events.json`, { cache: "no-store" }).then((r) => r.json()),
-      badgesPromise,
-    ]);
+    const [events, badges] = await Promise.all([eventsPromise, badgesPromise]);
     const now = Date.now();
     const sets = new Map((badges.data || []).map((s) => [s.set_id, s]));
     const live = events
@@ -130,6 +134,7 @@ document.getElementById("testNotification").addEventListener("click", async () =
 // Twitch's badge menu identifies each badge by the ID in its image address;
 // the same ID appears in badgedrops.com's global badge list, so we match on it.
 let mineView = "have";
+let showUnavailable = false;
 
 function catalogFrom(badges) {
   const byId = new Map();
@@ -170,23 +175,78 @@ async function renderMine() {
   count.append(when);
   filter.hidden = false;
 
-  const list = mineView === "have" ? have : catalog.filter((b) => !owned.has(b.id));
-  for (const b of list) {
-    const link = document.createElement("a");
-    link.href = badgeUrl(b.set, b.version);
-    link.target = "_blank";
-    link.rel = "noopener";
-    link.title = b.title;
-    const img = document.createElement("img");
-    img.src = b.img;
-    img.alt = b.title;
-    img.loading = "lazy";
-    img.addEventListener("error", () => { img.style.visibility = "hidden"; });
-    link.append(img);
-    const item = document.createElement("li");
-    item.append(link);
-    grid.append(item);
+  const row = (className, child) => {
+    const li = document.createElement("li");
+    li.className = className;
+    li.append(child);
+    grid.append(li);
+  };
+  const section = (title, list) => {
+    if (!list.length) return;
+    row("mine-section", `${title} (${list.length})`);
+    for (const b of list) grid.append(badgeCell(b));
+  };
+
+  if (mineView === "have") {
+    for (const b of have) grid.append(badgeCell(b));
+    return;
   }
+
+  // Missing: what can still be earned first; badges with no current drop
+  // stay tucked away, since there's nothing to do about them right now.
+  let events = [];
+  try { events = await eventsPromise; } catch { /* no schedule: nothing counts as live */ }
+  const now = Date.now();
+  const liveSets = new Set();
+  const soonSets = new Set();
+  for (const e of events) {
+    if (!e.badge) continue;
+    if (isLive(e, now)) liveSets.add(e.badge.set);
+    else if (Date.parse(e.start) > now) soonSets.add(e.badge.set);
+  }
+  const groups = { live: [], soon: [], anytime: [], unavailable: [] };
+  for (const b of catalog) {
+    if (owned.has(b.id)) continue;
+    if (liveSets.has(b.set)) groups.live.push(b);
+    else if (soonSets.has(b.set)) groups.soon.push(b);
+    else if (EARN_ANYTIME.has(b.set)) groups.anytime.push(b);
+    else groups.unavailable.push(b);
+  }
+
+  if (!groups.live.length && !groups.soon.length && !groups.anytime.length) {
+    row("mine-section", "Nothing left to earn right now!");
+  }
+  section("Live now", groups.live);
+  section("Coming soon", groups.soon);
+  section("Earn anytime", groups.anytime);
+  if (groups.unavailable.length) {
+    if (showUnavailable) {
+      section("Not available right now", groups.unavailable);
+    } else {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = `Show ${groups.unavailable.length} not available right now`;
+      btn.addEventListener("click", () => { showUnavailable = true; renderMine(); });
+      row("mine-more", btn);
+    }
+  }
+}
+
+function badgeCell(b) {
+  const link = document.createElement("a");
+  link.href = badgeUrl(b.set, b.version);
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.title = b.title;
+  const img = document.createElement("img");
+  img.src = b.img;
+  img.alt = b.title;
+  img.loading = "lazy";
+  img.addEventListener("error", () => { img.style.visibility = "hidden"; });
+  link.append(img);
+  const item = document.createElement("li");
+  item.append(link);
+  return item;
 }
 
 for (const btn of document.querySelectorAll("#mineFilter button")) {
