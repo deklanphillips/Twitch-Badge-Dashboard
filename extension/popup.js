@@ -103,5 +103,24 @@ async function loadSwitches() {
   }
 }
 
+// ---- Test notification ----
+// Sends a sample alert so people can check notifications actually reach them.
+document.getElementById("testNotification").addEventListener("click", async () => {
+  const status = document.getElementById("testStatus");
+  if ((await chrome.notifications.getPermissionLevel()) === "denied") {
+    status.textContent = "Notifications are blocked for BadgeDrops. Allow them in Chrome's extension settings, then try again.";
+    return;
+  }
+  // Same id format as real alerts, so clicking it opens the Events page.
+  await chrome.notifications.create(`bd|${Date.now()}|test|${SITE}/events`, {
+    type: "basic",
+    iconUrl: "icons/icon128.png",
+    title: "BadgeDrops test notification",
+    message: "Notifications are working. You'll get alerts like this when a badge goes live.",
+    priority: 1,
+  });
+  status.textContent = "Sent! If nothing appeared, check your computer's notification settings for Chrome.";
+});
+
 loadLive();
 loadSwitches();
