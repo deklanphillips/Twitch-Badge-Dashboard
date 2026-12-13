@@ -101,3 +101,19 @@ var ONESIGNAL_APP_ID = "04dcaa9b-4ff8-4075-b015-7999b9f86e03";
     });
   }
 })();
+
+// ---- Chrome extension card (homepage) ----
+// Hidden until the extension is approved on the Chrome Web Store: flip
+// EXTENSION_LIVE to true then. Before that, add ?preview=extension to the
+// homepage URL to see the card. It only shows on desktop Chromium browsers
+// (Chrome, Edge, Brave, Opera), since that's where the extension can install.
+(function () {
+  var EXTENSION_LIVE = false;
+  var card = document.getElementById("extensionCard");
+  if (!card) return;
+  var preview = /[?&]preview=extension\b/.test(window.location.search);
+  var ua = window.navigator.userAgent;
+  var isChromium = /Chrome\//.test(ua) || /Edg\//.test(ua);
+  var isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(ua);
+  if ((EXTENSION_LIVE || preview) && isChromium && !isMobile) card.hidden = false;
+})();

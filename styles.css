@@ -688,6 +688,7 @@ a.badge-tile:hover { transform: translateY(-3px); border-color: var(--purple); }
   text-align: left;
 }
 .social-card.notify { background: #00c853; border-color: transparent; color: #0b2e18; }
+.social-card.extension { background: #f1f1f3; color: #18181b; }
 .install-hint { margin-top: 12px; color: var(--text-muted); font-size: 14px; }
 .install-hint strong { color: var(--text); }
 .social-icon { width: 34px; height: 34px; flex-shrink: 0; }
