@@ -12,6 +12,29 @@ function showStatus(text) {
   statusMessage.hidden = !text;
 }
 
+function selectChannel(login) {
+  channelInput.value = login;
+  history.replaceState(null, "", `?channel=${encodeURIComponent(login)}`);
+  loadChannel(login);
+}
+
+// A channel we haven't pre-downloaded: explain it and link the ones we have.
+function showUnavailable(login) {
+  statusMessage.replaceChildren(`We don't have @${login}'s badges yet. Try one of these channels: `);
+  SUGGESTED_CHANNELS.forEach((ch, i) => {
+    const link = document.createElement("a");
+    link.href = `?channel=${encodeURIComponent(ch)}`;
+    link.className = "detail-link";
+    link.textContent = ch;
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      selectChannel(ch);
+    });
+    statusMessage.append(link, i < SUGGESTED_CHANNELS.length - 1 ? ", " : ".");
+  });
+  statusMessage.hidden = false;
+}
+
 function renderBadgeSets(sets, displayName) {
   badgeGrid.replaceChildren();
   channelHeading.hidden = false;
@@ -52,11 +75,13 @@ async function loadChannel(login) {
     );
     renderBadgeSets(data.data, data.user ? data.user.display_name : login);
   } catch (err) {
-    showStatus(
-      err.message.includes("TWITCH_CLIENT_ID")
-        ? "Server isn't connected to Twitch yet — set TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET and restart (see README)."
-        : `Couldn't load badges: ${err.message}`
-    );
+    // Only the suggested channels are pre-downloaded; anything else is a miss,
+    // not a broken page, so say so and offer the ones that work.
+    if (err.message.includes("404") || !SUGGESTED_CHANNELS.includes(login)) {
+      showUnavailable(login);
+    } else {
+      showStatus("Couldn't load badges right now. Please try again in a moment.");
+    }
   }
 }
 
@@ -74,11 +99,7 @@ for (const ch of SUGGESTED_CHANNELS) {
   btn.type = "button";
   btn.className = "quick-chip";
   btn.textContent = ch;
-  btn.addEventListener("click", () => {
-    channelInput.value = ch;
-    history.replaceState(null, "", `?channel=${encodeURIComponent(ch)}`);
-    loadChannel(ch);
-  });
+  btn.addEventListener("click", () => selectChannel(ch));
   quickChannels.append(btn);
 }
 
