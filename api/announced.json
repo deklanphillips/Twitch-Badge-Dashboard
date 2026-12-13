@@ -2091,7 +2091,7 @@
   "set:giving": {
    "id": "1577640941248974949",
    "start": 1796083200000,
-   "end": 1797206399000,
+   "end": 1797235200000,
    "name": "Giving",
    "requirement": "See badge page",
    "description": "This badge was earned by donating $5 or more during Twitch Together for Good 2026!"
@@ -2099,7 +2099,7 @@
   "set:givinger": {
    "id": "1577640991244947459",
    "start": 1796083200000,
-   "end": 1797206399000,
+   "end": 1797235200000,
    "name": "Giving-er",
    "requirement": "See badge page",
    "description": "This badge was earned by donating $50 or more during Twitch Together for Good 2026!"
@@ -2107,7 +2107,7 @@
   "set:givingest": {
    "id": "1577641042209935440",
    "start": 1796083200000,
-   "end": 1797206399000,
+   "end": 1797235200000,
    "name": "Giving-est",
    "requirement": "See badge page",
    "description": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!"
@@ -2391,6 +2391,14 @@
    "name": "Merlies",
    "requirement": "Watch to earn",
    "description": "This badge was earned by watching a streamer in The Merlies category for 30min"
+  },
+  "set:support-a-streamer-2027": {
+   "id": "1581811879771250829",
+   "start": 1797264000000,
+   "end": 1797868740000,
+   "name": "Support a Streamer 2027",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the World of Tanks category during Holiday Ops 2027"
   }
  }
 }
