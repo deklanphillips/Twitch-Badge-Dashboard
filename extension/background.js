@@ -47,6 +47,14 @@ chrome.runtime.onInstalled.addListener(() => { schedule(); check(); });
 chrome.runtime.onStartup.addListener(() => { schedule(); check(); });
 chrome.alarms.onAlarm.addListener((alarm) => { if (alarm.name === ALARM) check(); });
 
+// The Twitch script asks us to close its tab once a "Sync my badges" run has
+// saved. Only tabs opened for syncing (marked with ?bdsync) are ever closed.
+chrome.runtime.onMessage.addListener((msg, sender) => {
+  if (msg && msg.type === "bd-close-sync-tab" && sender.tab && /[?&]bdsync\b/.test(sender.url || "")) {
+    chrome.tabs.remove(sender.tab.id);
+  }
+});
+
 chrome.notifications.onClicked.addListener((id) => {
   if (!id.startsWith("bd|")) return;
   const url = id.split("|").slice(3).join("|");
