@@ -13,6 +13,7 @@
 
   <nav class="tabs" role="tablist">
     <button class="tab" role="tab" id="tab-live" aria-selected="true" aria-controls="panel-live">Live now</button>
+    <button class="tab" role="tab" id="tab-mine" aria-selected="false" aria-controls="panel-mine">My badges</button>
     <button class="tab" role="tab" id="tab-alerts" aria-selected="false" aria-controls="panel-alerts">Alerts</button>
   </nav>
 
@@ -20,6 +21,17 @@
     <section id="panel-live" role="tabpanel" aria-labelledby="tab-live">
       <p class="status" id="liveStatus">Loading live badges…</p>
       <ul class="live-list" id="liveList"></ul>
+    </section>
+
+    <section id="panel-mine" role="tabpanel" aria-labelledby="tab-mine" hidden>
+      <p class="mine-count" id="mineCount"></p>
+      <div class="filter" id="mineFilter" hidden>
+        <button type="button" data-view="have" aria-pressed="true">Have</button>
+        <button type="button" data-view="missing" aria-pressed="false">Missing</button>
+      </div>
+      <ul class="mine-grid" id="mineGrid"></ul>
+      <button class="test-btn" id="syncBadges" type="button">Sync my badges from Twitch</button>
+      <p class="hint" id="mineHint">Opens your Twitch chat. Click the badge icon next to the chat box, and BadgeDrops saves the badges you own.</p>
     </section>
 
     <section id="panel-alerts" role="tabpanel" aria-labelledby="tab-alerts" hidden>

@@ -1,6 +1,10 @@
 import { SITE, isLive, badgeUrl } from "./logic.js";
 
 const DEFAULTS = { notifyLive: true, notifyBadges: true, notifyEmotes: true };
+const SYNC_URL = "https://www.twitch.tv/popout/officialdmo/chat?bdsync=1";
+
+// One download of the global badge list, shared by the Live and My badges tabs.
+const badgesPromise = fetch(`${SITE}/api/global-badges.json`, { cache: "no-store" }).then((r) => r.json());
 
 // ---- Tabs ----
 const tabs = [...document.querySelectorAll(".tab")];
@@ -31,7 +35,7 @@ async function loadLive() {
   try {
     const [events, badges] = await Promise.all([
       fetch(`${SITE}/api/events.json`, { cache: "no-store" }).then((r) => r.json()),
-      fetch(`${SITE}/api/global-badges.json`, { cache: "no-store" }).then((r) => r.json()),
+      badgesPromise,
     ]);
     const now = Date.now();
     const sets = new Map((badges.data || []).map((s) => [s.set_id, s]));
@@ -122,5 +126,86 @@ document.getElementById("testNotification").addEventListener("click", async () =
   status.textContent = "Sent! If nothing appeared, check your computer's notification settings for Chrome.";
 });
 
+// ---- My badges ----
+// Twitch's badge menu identifies each badge by the ID in its image address;
+// the same ID appears in badgedrops.com's global badge list, so we match on it.
+let mineView = "have";
+
+function catalogFrom(badges) {
+  const byId = new Map();
+  for (const set of badges.data || []) {
+    for (const v of set.versions) {
+      const id = ((v.image_url_1x || "").match(/\/badges\/v1\/([0-9a-f-]{36})\//) || [])[1];
+      if (id && !byId.has(id)) byId.set(id, { id, set: set.set_id, version: v.id, title: v.title || set.set_id, img: v.image_url_2x || v.image_url_1x });
+    }
+  }
+  return [...byId.values()];
+}
+
+async function renderMine() {
+  const count = document.getElementById("mineCount");
+  const filter = document.getElementById("mineFilter");
+  const grid = document.getElementById("mineGrid");
+  let catalog;
+  try {
+    catalog = catalogFrom(await badgesPromise);
+  } catch {
+    count.textContent = "Couldn't reach badgedrops.com. Check your connection and try again.";
+    return;
+  }
+  const { collection } = await chrome.storage.local.get("collection");
+  const owned = new Set(Object.keys((collection && collection.ids) || {}));
+  const have = catalog.filter((b) => owned.has(b.id));
+
+  grid.replaceChildren();
+  if (!collection) {
+    count.textContent = "You haven't synced your badges yet.";
+    filter.hidden = true;
+    return;
+  }
+  const mins = Math.max(0, Math.round((Date.now() - collection.syncedAt) / 60000));
+  count.replaceChildren(`You have ${have.length} of ${catalog.length} global badges `);
+  const when = document.createElement("span");
+  when.textContent = `· synced ${mins === 0 ? "just now" : mins < 60 ? `${mins} min ago` : `${Math.round(mins / 60)} h ago`}`;
+  count.append(when);
+  filter.hidden = false;
+
+  const list = mineView === "have" ? have : catalog.filter((b) => !owned.has(b.id));
+  for (const b of list) {
+    const link = document.createElement("a");
+    link.href = badgeUrl(b.set, b.version);
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.title = b.title;
+    const img = document.createElement("img");
+    img.src = b.img;
+    img.alt = b.title;
+    img.loading = "lazy";
+    img.addEventListener("error", () => { img.style.visibility = "hidden"; });
+    link.append(img);
+    const item = document.createElement("li");
+    item.append(link);
+    grid.append(item);
+  }
+}
+
+for (const btn of document.querySelectorAll("#mineFilter button")) {
+  btn.addEventListener("click", () => {
+    mineView = btn.dataset.view;
+    for (const b of document.querySelectorAll("#mineFilter button")) b.setAttribute("aria-pressed", String(b === btn));
+    renderMine();
+  });
+}
+
+document.getElementById("syncBadges").addEventListener("click", () => {
+  chrome.tabs.create({ url: SYNC_URL });
+});
+
+// Refresh the tab if a sync finishes while the popup is open.
+chrome.storage.onChanged.addListener((changes, area) => {
+  if (area === "local" && changes.collection) renderMine();
+});
+
 loadLive();
 loadSwitches();
+renderMine();
