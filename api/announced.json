@@ -2383,6 +2383,14 @@
    "name": "Snorlax",
    "requirement": "Watch 20 minutes",
    "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+  },
+  "set:merlies": {
+   "id": "1581734357347864779",
+   "start": 1797210000000,
+   "end": 1799621940000,
+   "name": "Merlies",
+   "requirement": "Watch to earn",
+   "description": "This badge was earned by watching a streamer in The Merlies category for 30min"
   }
  }
 }
