@@ -113,21 +113,41 @@ async function loadSwitches() {
 
 // ---- Test notification ----
 // Sends a sample alert so people can check notifications actually reach them.
+// Always ends by telling the person what happened, and if Chrome accepted the
+// notification but nothing showed up, how to unblock it on their computer.
+const OS_HELP = {
+  win: "Chrome sent it, so Windows is hiding it. Open Windows Settings → System → Notifications: turn Notifications on, make sure Google Chrome is on, and turn off Do not disturb / Focus. Then try again.",
+  mac: "Chrome sent it, so macOS is hiding it. Open System Settings → Notifications → Google Chrome: turn on Allow notifications, set the style to Alerts, and turn off Focus. Then try again.",
+  cros: "Chrome sent it, so your Chromebook is hiding it. Click the clock, then make sure Do not disturb is off and notifications are allowed for Chrome.",
+  linux: "Chrome sent it, so your desktop is hiding it. Check your system's notification settings and Do not disturb.",
+};
+
 document.getElementById("testNotification").addEventListener("click", async () => {
   const status = document.getElementById("testStatus");
-  if ((await chrome.notifications.getPermissionLevel()) === "denied") {
-    status.textContent = "Notifications are blocked for BadgeDrops. Allow them in Chrome's extension settings, then try again.";
-    return;
+  status.textContent = "Sending…";
+  try {
+    if ((await chrome.notifications.getPermissionLevel()) === "denied") {
+      status.textContent = "Notifications are blocked for BadgeDrops. Go to chrome://extensions → BadgeDrops → Details → Site settings, allow Notifications, then try again.";
+      return;
+    }
+    // Same id format as real alerts, so clicking it opens the Events page.
+    // requireInteraction keeps it on screen until dismissed, so it can't flash past unseen.
+    const id = await chrome.notifications.create(`bd|${Date.now()}|test|${SITE}/events`, {
+      type: "basic",
+      iconUrl: chrome.runtime.getURL("icons/icon128.png"),
+      title: "BadgeDrops test notification",
+      message: "Notifications are working. You'll get alerts like this when a badge goes live.",
+      priority: 2,
+      requireInteraction: true,
+    });
+    const shown = id && id in (await chrome.notifications.getAll());
+    const { os } = await chrome.runtime.getPlatformInfo();
+    status.textContent = shown
+      ? `Sent! It should be on your screen now. If you can't see it: ${OS_HELP[os] || OS_HELP.linux}`
+      : "Chrome didn't accept the notification. Restart Chrome and try again.";
+  } catch (err) {
+    status.textContent = `Couldn't send the test notification: ${err && err.message ? err.message : err}`;
   }
-  // Same id format as real alerts, so clicking it opens the Events page.
-  await chrome.notifications.create(`bd|${Date.now()}|test|${SITE}/events`, {
-    type: "basic",
-    iconUrl: "icons/icon128.png",
-    title: "BadgeDrops test notification",
-    message: "Notifications are working. You'll get alerts like this when a badge goes live.",
-    priority: 1,
-  });
-  status.textContent = "Sent! If nothing appeared, check your computer's notification settings for Chrome.";
 });
 
 // ---- My badges ----

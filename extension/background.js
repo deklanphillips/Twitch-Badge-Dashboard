@@ -26,7 +26,7 @@ async function check() {
       // works after the worker has been shut down and restarted.
       await chrome.notifications.create(`bd|${Date.now()}|${n.kind}|${n.url}`, {
         type: "basic",
-        iconUrl: "icons/icon128.png",
+        iconUrl: chrome.runtime.getURL("icons/icon128.png"),
         title: n.title,
         message: n.message,
         priority: 1,
