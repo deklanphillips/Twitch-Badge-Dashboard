@@ -2470,6 +2470,26 @@
   "confirmed": true
  },
  {
+  "name": "Support a Streamer 2027",
+  "channel": "World of Tanks",
+  "description": "This badge was earned by subscribing or gifting a sub to a streamer in the World of Tanks category during Holiday Ops 2027",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-14T16:00:00.000Z",
+  "end": "2026-12-21T15:59:00.000Z",
+  "badge": {
+   "set": "support-a-streamer-2027",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true,
+  "where": {
+   "type": "category",
+   "label": "World of Tanks category",
+   "url": "https://www.twitch.tv/directory/category/world-of-tanks"
+  }
+ },
+ {
   "name": "Two Point Dino",
   "channel": "Two Point Museum",
   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Two Point Museum category.",
@@ -3118,7 +3138,7 @@
   "description": "This badge was earned by donating $5 or more during Twitch Together for Good 2026!",
   "requirement": "See badge page",
   "start": "2026-12-01T00:00:00.000Z",
-  "end": "2026-12-13T23:59:59.000Z",
+  "end": "2026-12-14T08:00:00.000Z",
   "badge": {
    "set": "giving",
    "version": "1"
@@ -3131,7 +3151,7 @@
   "description": "This badge was earned by donating $50 or more during Twitch Together for Good 2026!",
   "requirement": "See badge page",
   "start": "2026-12-01T00:00:00.000Z",
-  "end": "2026-12-13T23:59:59.000Z",
+  "end": "2026-12-14T08:00:00.000Z",
   "badge": {
    "set": "givinger",
    "version": "1"
@@ -3144,7 +3164,7 @@
   "description": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!",
   "requirement": "See badge page",
   "start": "2026-12-01T00:00:00.000Z",
-  "end": "2026-12-13T23:59:59.000Z",
+  "end": "2026-12-14T08:00:00.000Z",
   "badge": {
    "set": "givingest",
    "version": "1"
