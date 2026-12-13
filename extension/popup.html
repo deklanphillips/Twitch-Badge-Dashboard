@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>BadgeDrops</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="top">
+    <img src="icons/icon32.png" alt="" width="24" height="24" />
+    <span class="brand">Badge<strong>Drops</strong></span>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-live" aria-selected="true" aria-controls="panel-live">Live now</button>
+    <button class="tab" role="tab" id="tab-alerts" aria-selected="false" aria-controls="panel-alerts">Alerts</button>
+  </nav>
+
+  <main>
+    <section id="panel-live" role="tabpanel" aria-labelledby="tab-live">
+      <p class="status" id="liveStatus">Loading live badges…</p>
+      <ul class="live-list" id="liveList"></ul>
+    </section>
+
+    <section id="panel-alerts" role="tabpanel" aria-labelledby="tab-alerts" hidden>
+      <p class="hint">Get a notification on your computer when:</p>
+      <div class="setting">
+        <div>
+          <p class="setting-title">A badge goes live</p>
+          <p class="setting-desc">The moment a badge drop starts.</p>
+        </div>
+        <button class="switch" role="switch" data-key="notifyLive" aria-checked="true" aria-label="A badge goes live"></button>
+      </div>
+      <div class="setting">
+        <div>
+          <p class="setting-title">A new badge is added</p>
+          <p class="setting-desc">A new global badge appears on Twitch.</p>
+        </div>
+        <button class="switch" role="switch" data-key="notifyBadges" aria-checked="true" aria-label="A new badge is added"></button>
+      </div>
+      <div class="setting">
+        <div>
+          <p class="setting-title">A new emote is added</p>
+          <p class="setting-desc">A new global emote appears on Twitch.</p>
+        </div>
+        <button class="switch" role="switch" data-key="notifyEmotes" aria-checked="true" aria-label="A new emote is added"></button>
+      </div>
+      <p class="hint" id="lastCheck"></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="https://badgedrops.com" target="_blank" rel="noopener">badgedrops.com</a>
+    <a href="https://discord.gg/GMNTMfBBdf" target="_blank" rel="noopener">Discord</a>
+    <a href="https://www.twitch.tv/officialdmo" target="_blank" rel="noopener">Twitch</a>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

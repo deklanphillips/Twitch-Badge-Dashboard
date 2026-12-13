@@ -14,7 +14,7 @@ const ROOT = path.join(__dirname, "..");
 // Find every .html file in the repo (skip node_modules / .git / mobile).
 function htmlFiles(dir, acc = []) {
   for (const name of fs.readdirSync(dir)) {
-    if (name === "node_modules" || name === ".git" || name === "mobile") continue;
+    if (name === "node_modules" || name === ".git" || name === "mobile" || name === "extension") continue;
     const full = path.join(dir, name);
     const st = fs.statSync(full);
     if (st.isDirectory()) htmlFiles(full, acc);
