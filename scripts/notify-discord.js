@@ -114,9 +114,9 @@ async function discordApi(method, suffix, body, attempt = 0) {
 // Drops a machine-readable "BDQ {json}" message into a private Discord channel.
 // The BadgeDrops Devvit app (reddit-bot/) installed on r/TwitchBadgeDrops reads
 // that channel every 15 minutes and turns each message into a Reddit post.
-// Needs DISCORD_BOT_TOKEN + DISCORD_REDDIT_QUEUE_CHANNEL; skipped otherwise.
+// Uses DISCORD_BOT_TOKEN and the private #reddit-queue channel below.
 // Never throws: a Reddit hiccup must not block Discord, push or the data commit.
-const REDDIT_QUEUE_CHANNEL = process.env.DISCORD_REDDIT_QUEUE_CHANNEL;
+const REDDIT_QUEUE_CHANNEL = process.env.DISCORD_REDDIT_QUEUE_CHANNEL || "1582147206872571975";
 async function queueReddit(kind, title, url) {
   if (!BOT_TOKEN || !REDDIT_QUEUE_CHANNEL) return;
   const item = { v: 1, kind, title: title.slice(0, 300), url, flair: kind === "live" ? "Live Now" : "New Badge" };
