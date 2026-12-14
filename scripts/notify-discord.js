@@ -111,7 +111,8 @@ async function discordApi(method, suffix, body, attempt = 0) {
 }
 
 // ---- Reddit queue (r/TwitchBadgeDrops) ----
-// Drops a machine-readable "BDQ {json}" message into a private Discord channel.
+// When a badge goes live, drops a machine-readable "BDQ {json}" message into a
+// private Discord channel. (New-badge announcements stay Discord-only.)
 // The BadgeDrops Devvit app (reddit-bot/) installed on r/TwitchBadgeDrops reads
 // that channel every 2 minutes and turns each message into a Reddit post.
 // Uses DISCORD_BOT_TOKEN and the private #reddit-queue channel below.
@@ -249,7 +250,6 @@ async function runBadges(events, badges, announced) {
       fields,
       footer: { text: "badgedrops.com" },
     }, ROLE_BADGES);
-    await queueReddit("new", `🆕 New Twitch badge: ${name}${ev && ev.requirement ? ` (${ev.requirement})` : ""}`, url);
     console.log(`announced NEW badge: ${name}`);
   }
   announced.detected = [...detected];
