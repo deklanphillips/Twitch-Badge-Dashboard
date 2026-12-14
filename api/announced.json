@@ -1213,7 +1213,7 @@
   "set:spiderman": {
    "id": "1530266136715726971",
    "start": 1784876400000,
-   "end": 1785135540000,
+   "end": 1787252340000,
    "name": "Spider-Man",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Tōkon category during the Open Beta!"
@@ -1557,7 +1557,7 @@
   "set:wolf-medallion": {
    "id": "1554254144628596847",
    "start": 1790676000000,
-   "end": 1793091540000,
+   "end": 1793095140000,
    "name": "Wolf Medallion",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by subscribing or gifting a sub to a streamer in The Witcher 3 category during launch of The Witcher 3: Wild Hunt – Remastered"
@@ -1669,7 +1669,7 @@
   "set:streamer-awards-2026-vote": {
    "id": "1560376625655451729",
    "start": 1792170000000,
-   "end": 1792213140000,
+   "end": 1794556740000,
    "name": "Streamer Awards 2026 Vote",
    "requirement": "Watch to earn",
    "description": "This badge was earned by watching and voting on the 2026 Streamer Awards!"
@@ -1917,7 +1917,7 @@
   "set:jordan-x-space-jam": {
    "id": "1569888230701142079",
    "start": 1794601500000,
-   "end": 1794700799000,
+   "end": 1795204740000,
    "name": "Jordan x Space Jam",
    "requirement": "Watch to earn",
    "description": "This badge was earned by watching Jordan x Space Jam streams during TwitchCon San Diego 2026!"
