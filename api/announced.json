@@ -710,7 +710,8 @@
   "psyduck",
   "slowbro",
   "slowpoke",
-  "snorlax"
+  "snorlax",
+  "merlies"
  ],
  "emotes": [
   "emotesv2_09a0aeda7a6b4722b97429ddb591e028",
@@ -2087,30 +2088,6 @@
    "name": "St Trina",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category."
-  },
-  "set:giving": {
-   "id": "1577640941248974949",
-   "start": 1796083200000,
-   "end": 1797235200000,
-   "name": "Giving",
-   "requirement": "See badge page",
-   "description": "This badge was earned by donating $5 or more during Twitch Together for Good 2026!"
-  },
-  "set:givinger": {
-   "id": "1577640991244947459",
-   "start": 1796083200000,
-   "end": 1797235200000,
-   "name": "Giving-er",
-   "requirement": "See badge page",
-   "description": "This badge was earned by donating $50 or more during Twitch Together for Good 2026!"
-  },
-  "set:givingest": {
-   "id": "1577641042209935440",
-   "start": 1796083200000,
-   "end": 1797235200000,
-   "name": "Giving-est",
-   "requirement": "See badge page",
-   "description": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!"
   },
   "set:ace-combat-8-tasha": {
    "id": "1578042593009344662",

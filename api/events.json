@@ -3133,45 +3133,6 @@
   "confirmed": true
  },
  {
-  "name": "Giving",
-  "channel": "Twitch",
-  "description": "This badge was earned by donating $5 or more during Twitch Together for Good 2026!",
-  "requirement": "See badge page",
-  "start": "2026-12-01T00:00:00.000Z",
-  "end": "2026-12-14T08:00:00.000Z",
-  "badge": {
-   "set": "giving",
-   "version": "1"
-  },
-  "confirmed": true
- },
- {
-  "name": "Giving-er",
-  "channel": "Twitch",
-  "description": "This badge was earned by donating $50 or more during Twitch Together for Good 2026!",
-  "requirement": "See badge page",
-  "start": "2026-12-01T00:00:00.000Z",
-  "end": "2026-12-14T08:00:00.000Z",
-  "badge": {
-   "set": "givinger",
-   "version": "1"
-  },
-  "confirmed": true
- },
- {
-  "name": "Giving-est",
-  "channel": "Twitch",
-  "description": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!",
-  "requirement": "See badge page",
-  "start": "2026-12-01T00:00:00.000Z",
-  "end": "2026-12-14T08:00:00.000Z",
-  "badge": {
-   "set": "givingest",
-   "version": "1"
-  },
-  "confirmed": true
- },
- {
   "name": "Golduck",
   "channel": "Pokémon FireRed/LeafGreen",
   "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
