@@ -28,6 +28,8 @@ jobs:
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
       - name: Build consolidated events.json (for the mobile app)
         run: node scripts/generate-events.js
+      - name: Build badge pages and sitemap
+        run: node scripts/generate-badge-pages.js
       - name: Cache-bust assets
         run: node scripts/stamp-assets.js
       - name: Announce on Discord

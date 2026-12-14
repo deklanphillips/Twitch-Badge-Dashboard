@@ -317,7 +317,7 @@ function render() {
     } else {
       const linked = event.badge ? (imgFor(event.badge) || event.badge) : matchBadge(event.name);
       bar.href = linked
-        ? `/badge?set=${encodeURIComponent(linked.set)}&version=${encodeURIComponent(linked.version)}`
+        ? badgePath(linked.set, linked.version)
         : `/badges?q=${encodeURIComponent(event.name)}`;
       const badgeImg = linked && linked.image
         ? (() => { const i = document.createElement("img"); i.src = linked.image; i.alt = ""; return i; })()

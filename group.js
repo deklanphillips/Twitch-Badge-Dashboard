@@ -90,7 +90,7 @@ async function load() {
     for (const m of members) {
       const row = document.createElement("a");
       row.className = "group-tier";
-      row.href = `/badge?set=${encodeURIComponent(m.badge.set)}&version=${encodeURIComponent(m.badge.version)}`;
+      row.href = badgePath(m.badge.set, m.badge.version);
 
       const icon = document.createElement("div");
       icon.className = "group-tier-icon";

@@ -18,6 +18,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const { badgePath } = require("./badge-path");
 
 const OUT_DIR = path.join(__dirname, "..", "api");
 const FALLBACK = process.env.DISCORD_WEBHOOK_URL;
@@ -54,7 +55,7 @@ const howToEarn = (ev) => `How to earn: ${ev.requirement || "see badgedrops.com"
 function linkFor(ev) {
   return ev.group
     ? `${SITE}/group?id=${encodeURIComponent(ev.group)}`
-    : `${SITE}/badge?set=${encodeURIComponent(ev.badge.set)}&version=${encodeURIComponent(ev.badge.version)}`;
+    : `${SITE}${badgePath(ev.badge.set, ev.badge.version)}`;
 }
 
 function eventKey(ev) {
@@ -202,7 +203,7 @@ async function runBadges(events, badges, announced) {
     const ev = autoBySet.get(key); // richer info if it's a known drop/event
     const name = (ev && ev.name) || v.title || key;
     const img = v.image_url_4x || v.image_url_2x || v.image_url_1x;
-    const url = ev ? linkFor(ev) : `${SITE}/badge?set=${encodeURIComponent(key)}&version=${encodeURIComponent(v.id || "1")}`;
+    const url = ev ? linkFor(ev) : `${SITE}${badgePath(key, v.id || "1")}`;
     const fields = [];
     if (ev && ev.confirmed && ev.start) fields.push({ name: "Starts", value: stamp(ev.start), inline: true });
     if (ev && ev.confirmed && ev.end) fields.push({ name: "Ends", value: stamp(ev.end), inline: true });

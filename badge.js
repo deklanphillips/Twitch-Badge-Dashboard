@@ -1,6 +1,10 @@
+// Each badge has its own pre-built page at a clean URL (/badge/<set>/), which
+// sets window.BADGE_PAGE. Old links (/badge?set=…&version=…) are sent there.
 const params = new URLSearchParams(location.search);
-const setId = params.get("set");
-const versionId = params.get("version");
+const prebuilt = window.BADGE_PAGE || null;
+const setId = prebuilt ? prebuilt.set : params.get("set");
+const versionId = prebuilt ? prebuilt.version : (params.get("version") || (setId ? "1" : null));
+if (!prebuilt && setId) location.replace(badgePath(setId, versionId) + location.hash);
 
 const detail = document.getElementById("badgeDetail");
 const statusMessage = document.getElementById("statusMessage");
@@ -61,6 +65,7 @@ const dateFmt = new Intl.DateTimeFormat(undefined, {
 });
 
 async function load() {
+  if (!prebuilt && setId) return; // redirecting to the badge's own page
   if (!setId || !versionId) {
     statusMessage.textContent = "No badge specified.";
     return;
@@ -76,7 +81,7 @@ async function load() {
     if (!version) throw new Error(`Version "${versionId}" not found in set "${setId}".`);
 
     breadcrumb.textContent = `HOME / TWITCH / GLOBAL-BADGES / ${setId.toUpperCase()} / ${versionId}`;
-    document.title = `${version.title || setId} — BadgeDrops`;
+    if (!prebuilt) document.title = `${version.title || setId} — BadgeDrops`;
 
     // Auto-detected events carry confirmed dates for badges that aren't in the
     // imported availability data (e.g. EWC, campaign badges). Build an
@@ -114,7 +119,10 @@ async function load() {
     } catch { /* no auto-events file — fine */ }
 
     // Size previews
+    // Pre-built pages already contain a plain version of these sections (so
+    // search engines can read them); swap in the full live version.
     const sizePreviews = document.getElementById("sizePreviews");
+    sizePreviews.replaceChildren();
     for (const [label, url] of [
       ["1x", version.image_url_1x],
       ["2x", version.image_url_2x],
@@ -135,6 +143,7 @@ async function load() {
 
     // Metadata fields
     const detailFields = document.getElementById("detailFields");
+    detailFields.replaceChildren();
     detailFields.append(
       field("Title", version.title),
       field("Description", version.description),
@@ -377,7 +386,7 @@ async function load() {
       }
     }
 
-    eventInfo.append(availSection);
+    eventInfo.replaceChildren(availSection);
     statusMessage.hidden = true;
     detail.hidden = false;
 

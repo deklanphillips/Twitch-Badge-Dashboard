@@ -20,7 +20,7 @@ function renderBadgeSets() {
       shown++;
       const link = document.createElement("a");
       link.className = "badge-tile";
-      link.href = `/badge?set=${encodeURIComponent(set.set_id)}&version=${encodeURIComponent(version.id)}`;
+      link.href = badgePath(set.set_id, version.id);
       const img = document.createElement("img");
       img.src = version.image_url_4x || version.image_url_2x || version.image_url_1x;
       img.alt = title;
