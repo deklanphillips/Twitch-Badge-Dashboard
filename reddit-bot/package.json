@@ -1,0 +1,29 @@
+{
+  "private": true,
+  "name": "badgedrops-bot",
+  "version": "0.0.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild --bundle --log-level=warning --sourcemap=linked --target=es2023 --format=cjs --outdir=dist/server --platform=node --minify src/server/index.ts",
+    "clean": "rm -rf dist/",
+    "login": "devvit login",
+    "dev": "devvit playtest",
+    "deploy": "npm run clean && devvit upload",
+    "launch": "npm run clean && devvit publish",
+    "test": "npm run test:types && npm run test:unit && npm run build",
+    "test:types": "tsc -p .",
+    "test:unit": "node --experimental-strip-types --no-warnings=ExperimentalWarning --test src/server/*.test.ts",
+    "watch": "npm run build -- --watch=forever"
+  },
+  "devDependencies": {
+    "@devvit/web": "0.15.8",
+    "@types/node": "24.19.4",
+    "devvit": "0.15.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "badgedrops-bot",
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.js"
+  },
+  "permissions": {
+    "http": {
+      "enable": true,
+      "domains": [
+        "discord.com"
+      ]
+    },
+    "redis": true,
+    "reddit": {
+      "enable": true,
+      "scope": "moderator"
+    }
+  },
+  "scheduler": {
+    "tasks": {
+      "check-queue": {
+        "endpoint": "/internal/cron/check-queue",
+        "cron": "*/15 * * * *"
+      }
+    }
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "BadgeDrops bot: check now",
+        "description": "Post any new BadgeDrops badge announcements right away.",
+        "forUserType": "moderator",
+        "location": "subreddit",
+        "endpoint": "/internal/menu/check-now"
+      }
+    ]
+  },
+  "settings": {
+    "global": {
+      "discordBotToken": {
+        "type": "string",
+        "label": "Discord bot token",
+        "helpText": "Token of the BadgeDrops Discord bot. Set with: npx devvit settings set discordBotToken",
+        "isSecret": true
+      }
+    },
+    "subreddit": {
+      "queueChannelId": {
+        "type": "string",
+        "label": "Discord queue channel ID",
+        "helpText": "ID of the private BadgeDrops Discord channel (#reddit-queue) the bot reads new-badge announcements from. Already set to BadgeDrops' channel; only change it if you move the channel.",
+        "defaultValue": "1582147206872571975"
+      }
+    }
+  },
+  "scripts": {
+    "dev": "npm run watch",
+    "build": "npm run build"
+  }
+}
