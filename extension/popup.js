@@ -4,8 +4,8 @@ const DEFAULTS = { notifyLive: true, notifyBadges: true, notifyEmotes: true };
 const SYNC_URL = "https://www.twitch.tv/popout/officialdmo/chat?bdsync=1";
 
 // One download each of the badge list and drop schedule, shared by the tabs.
-const badgesPromise = fetch(`${SITE}/api/global-badges.json`, { cache: "no-store" }).then((r) => r.json());
-const eventsPromise = fetch(`${SITE}/api/events.json`, { cache: "no-store" }).then((r) => r.json());
+const badgesPromise = fetch(`${SITE}/api/global-badges.json`, { cache: "no-cache" }).then((r) => r.json());
+const eventsPromise = fetch(`${SITE}/api/events.json`, { cache: "no-cache" }).then((r) => r.json());
 
 // Badges a regular viewer can earn at any time, outside any drop.
 const EARN_ANYTIME = new Set([
@@ -107,7 +107,7 @@ async function loadSwitches() {
   if (lastCheck) {
     const mins = Math.max(0, Math.round((Date.now() - lastCheck) / 60000));
     document.getElementById("lastCheck").textContent =
-      `Checks for new drops every 15 minutes. Last checked ${mins === 0 ? "just now" : `${mins} min ago`}.`;
+      `Checks for new drops every 2 minutes. Last checked ${mins === 0 ? "just now" : `${mins} min ago`}.`;
   }
 }
 

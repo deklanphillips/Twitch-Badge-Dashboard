@@ -12,7 +12,9 @@ export function isLive(ev, now) {
 }
 
 export function badgeUrl(set, version = "1") {
-  return `${SITE}/badge?set=${encodeURIComponent(set)}&version=${encodeURIComponent(version)}`;
+  // Clean badge page URL (matches badgePath() on the site).
+  const v = version == null || version === "" ? "1" : String(version);
+  return `${SITE}/badge/${encodeURIComponent(set)}/` + (v === "1" ? "" : `${encodeURIComponent(v)}/`);
 }
 
 // Several items found in one check become one notification, not a flood.
