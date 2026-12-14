@@ -22,7 +22,7 @@
     "tasks": {
       "check-queue": {
         "endpoint": "/internal/cron/check-queue",
-        "cron": "*/15 * * * *"
+        "cron": "*/2 * * * *"
       }
     }
   },

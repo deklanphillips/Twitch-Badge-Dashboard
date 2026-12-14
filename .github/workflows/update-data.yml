@@ -2,7 +2,7 @@ name: Update Twitch data
 
 on:
   schedule:
-    - cron: "*/30 * * * *" # every 30 minutes (best-effort; GitHub may delay)
+    - cron: "*/10 * * * *" # every 10 minutes (best-effort; GitHub may delay)
   workflow_dispatch: {} # run manually from the Actions tab
   push:
     branches: [main]

@@ -24,7 +24,7 @@ that one community) and its members, who get badge news without leaving Reddit.
    line to a **private channel in the BadgeDrops Discord server** whenever a badge is added or
    goes live, e.g.
    `BDQ {"v":1,"kind":"live","title":"🟢 LIVE: Witcher Holidays Ciri Twitch Badge","url":"https://badgedrops.com/badge/witcher-holidays-ciri/","flair":"Live Now"}`
-2. Every 15 minutes, this app reads new messages from that one channel.
+2. Every 2 minutes, this app reads new messages from that one channel.
 3. For each new announcement it submits a link post with that title and link, and applies
    the subreddit's matching post flair (for example "🟢 Live Now" or "🆕 New Badge") if the
    community has one. Messages that are not in this format are ignored.
@@ -42,7 +42,7 @@ that one community) and its members, who get badge news without leaving Reddit.
 
 ## Using it
 
-- It runs on its own every 15 minutes; nothing else is needed.
+- It runs on its own every 2 minutes; nothing else is needed.
 - To post right away (handy for testing), open the subreddit's mod menu (⋯) and choose
   **BadgeDrops bot: check now**. A message shows how many posts were made, or why none were.
 - Problems (for example, a wrong channel ID or token) are shown in that message and in the

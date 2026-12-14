@@ -113,7 +113,7 @@ async function discordApi(method, suffix, body, attempt = 0) {
 // ---- Reddit queue (r/TwitchBadgeDrops) ----
 // Drops a machine-readable "BDQ {json}" message into a private Discord channel.
 // The BadgeDrops Devvit app (reddit-bot/) installed on r/TwitchBadgeDrops reads
-// that channel every 15 minutes and turns each message into a Reddit post.
+// that channel every 2 minutes and turns each message into a Reddit post.
 // Uses DISCORD_BOT_TOKEN and the private #reddit-queue channel below.
 // Never throws: a Reddit hiccup must not block Discord, push or the data commit.
 const REDDIT_QUEUE_CHANNEL = process.env.DISCORD_REDDIT_QUEUE_CHANNEL || "1582147206872571975";
@@ -462,7 +462,7 @@ async function runScheduledEvents(events, badges, announced) {
       if (!res.ok) {
         const text = await res.text();
         // Discord can't edit an event that has already finished. Record the new
-        // details anyway so we stop retrying (and logging) every 30 minutes.
+        // details anyway so we stop retrying (and logging) on every run.
         if (/INVALID_END_BY_STATUS|finished event/i.test(text)) {
           announced.events[u.key] = { id: rec.id, start: u.start, end: u.end, name: u.name, requirement: u.requirement, description: u.description };
           changed = true;
