@@ -459,7 +459,19 @@ async function runScheduledEvents(events, badges, announced) {
       // Only move the start if the event hasn't begun yet (Discord rejects otherwise).
       if (u.start > now) body.scheduled_start_time = new Date(u.start).toISOString();
       const res = await discordApi("PATCH", `/${rec.id}`, body);
-      if (!res.ok) { console.error(`update failed ${u.name}: ${res.status} ${await res.text()}`); continue; }
+      if (!res.ok) {
+        const text = await res.text();
+        // Discord can't edit an event that has already finished. Record the new
+        // details anyway so we stop retrying (and logging) every 30 minutes.
+        if (/INVALID_END_BY_STATUS|finished event/i.test(text)) {
+          announced.events[u.key] = { id: rec.id, start: u.start, end: u.end, name: u.name, requirement: u.requirement, description: u.description };
+          changed = true;
+          console.log(`event already finished on Discord, not updating: ${u.name}`);
+          continue;
+        }
+        console.error(`update failed ${u.name}: ${res.status} ${text}`);
+        continue;
+      }
       announced.events[u.key] = { id: rec.id, start: u.start, end: u.end, name: u.name, requirement: u.requirement, description: u.description };
       changed = true;
       console.log(`updated event: ${u.name} (${rec.id})`);
