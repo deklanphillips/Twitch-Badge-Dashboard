@@ -110,6 +110,39 @@ async function discordApi(method, suffix, body, attempt = 0) {
   return res;
 }
 
+// ---- Reddit queue (r/TwitchBadgeDrops) ----
+// Drops a machine-readable "BDQ {json}" message into a private Discord channel.
+// The BadgeDrops Devvit app (reddit-bot/) installed on r/TwitchBadgeDrops reads
+// that channel every 15 minutes and turns each message into a Reddit post.
+// Needs DISCORD_BOT_TOKEN + DISCORD_REDDIT_QUEUE_CHANNEL; skipped otherwise.
+// Never throws: a Reddit hiccup must not block Discord, push or the data commit.
+const REDDIT_QUEUE_CHANNEL = process.env.DISCORD_REDDIT_QUEUE_CHANNEL;
+async function queueReddit(kind, title, url) {
+  if (!BOT_TOKEN || !REDDIT_QUEUE_CHANNEL) return;
+  const item = { v: 1, kind, title: title.slice(0, 300), url, flair: kind === "live" ? "Live Now" : "New Badge" };
+  try {
+    for (let attempt = 0; attempt < 4; attempt++) {
+      const res = await fetch(`https://discord.com/api/v10/channels/${REDDIT_QUEUE_CHANNEL}/messages`, {
+        method: "POST",
+        headers: { Authorization: `Bot ${BOT_TOKEN}`, "Content-Type": "application/json" },
+        body: JSON.stringify({ content: `BDQ ${JSON.stringify(item)}`, allowed_mentions: { parse: [] } }),
+        signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
+      });
+      if (res.status === 429) {
+        const info = await res.json().catch(() => ({}));
+        await new Promise((r) => setTimeout(r, Math.ceil((info.retry_after || 1) * 1000) + 300));
+        continue;
+      }
+      if (!res.ok) console.error(`Reddit queue post failed: ${res.status} ${await res.text()}`);
+      else console.log(`queued for Reddit (${kind}): ${title}`);
+      break;
+    }
+    await new Promise((r) => setTimeout(r, 500));
+  } catch (e) {
+    console.error("Reddit queue error:", e.message);
+  }
+}
+
 // ---- Availability data (merged from StreamDatabase HTML) ----
 // auto-events.json only gets confirmed dates when Twitch's API exposes them;
 // most dates arrive via the StreamDatabase merge into availability-data.js.
@@ -216,6 +249,7 @@ async function runBadges(events, badges, announced) {
       fields,
       footer: { text: "badgedrops.com" },
     }, ROLE_BADGES);
+    await queueReddit("new", `🆕 New Twitch badge: ${name}${ev && ev.requirement ? ` (${ev.requirement})` : ""}`, url);
     console.log(`announced NEW badge: ${name}`);
   }
   announced.detected = [...detected];
@@ -310,6 +344,11 @@ async function runLive(events, badges, announced) {
       `${earn}${ends} Tap for details.`,
       linkFor(ev),
       badgeImage(badges, ev.badge.set, ev.badge.version),
+    );
+    await queueReddit(
+      "live",
+      `🟢 LIVE: ${ev.name} Twitch badge${ev.requirement ? `: ${ev.requirement}` : ""}${end !== null ? ` (ends ${shortDate(end)})` : ""}`,
+      linkFor(ev),
     );
     console.log(`announced LIVE badge: ${ev.name}`);
   }
