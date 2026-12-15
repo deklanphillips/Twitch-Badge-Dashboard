@@ -3055,6 +3055,51 @@
   }
  },
  {
+  "name": "Epic Gifter 2026",
+  "channel": "Twitch",
+  "description": "This badge was earned by reaching Level 1 on a streamer’s Gifting Counter during Bonus Round 2026.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-18T00:00:00.000Z",
+  "end": "2026-12-31T23:59:59.000Z",
+  "badge": {
+   "set": "epic-gifter-2026",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true
+ },
+ {
+  "name": "Ultimate Gifter 2026",
+  "channel": "Twitch",
+  "description": "This badge was earned by reaching Level 9 on a streamer’s Gifting Counter during Bonus Round 2026.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-18T00:00:00.000Z",
+  "end": "2026-12-31T23:59:59.000Z",
+  "badge": {
+   "set": "ultimate-gifter-2026",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true
+ },
+ {
+  "name": "Ultra Gifter 2026",
+  "channel": "Twitch",
+  "description": "This badge was earned by reaching Level 6 on a streamer’s Gifting Counter during Bonus Round 2026.",
+  "emoji": "✨",
+  "requirement": "Sub or gift sub",
+  "start": "2026-12-18T00:00:00.000Z",
+  "end": "2026-12-31T23:59:59.000Z",
+  "badge": {
+   "set": "ultra-gifter-2026",
+   "version": "1"
+  },
+  "auto": true,
+  "confirmed": true
+ },
+ {
   "name": "Blastoise",
   "channel": "Just Chatting",
   "description": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",

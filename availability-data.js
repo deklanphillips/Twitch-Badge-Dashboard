@@ -15464,5 +15464,56 @@ const BADGE_AVAILABILITY = {
        ]
      }
    ]
+ },
+ "epic-gifter-2026": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-18T00:00:00Z",
+       "end": "2026-12-31T23:59:59Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": true,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
+     }
+   ]
+ },
+ "ultimate-gifter-2026": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-18T00:00:00Z",
+       "end": "2026-12-31T23:59:59Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": true,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
+     }
+   ]
+ },
+ "ultra-gifter-2026": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-18T00:00:00Z",
+       "end": "2026-12-31T23:59:59Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": true,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
+     }
+   ]
  }
 };
