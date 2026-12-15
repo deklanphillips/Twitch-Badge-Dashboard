@@ -495,6 +495,47 @@ async function runScheduledEvents(events, badges, announced) {
   return changed;
 }
 
+// ---- On-time go-live ----
+// Run after the regular pass with --on-time. If a known drop starts before the
+// next scheduled run (~10 min away), wait for that exact moment and announce it
+// then (Discord live post, phone push, Reddit queue) instead of up to 10
+// minutes late. Drops without a known start time are left to the regular runs.
+const ON_TIME_WINDOW_MS = 11 * 60 * 1000;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function runOnTime(events, badges, announced) {
+  const deadline = Date.now() + ON_TIME_WINDOW_MS;
+  let changed = false;
+  for (;;) {
+    const live = new Set(announced.live || []);
+    const now = Date.now();
+    const next = events
+      .filter((ev) => ev.confirmed !== false && ev.start && !live.has(ev.badge.set))
+      .map((ev) => Date.parse(ev.start))
+      .filter((t) => !isNaN(t) && t > now && t <= deadline)
+      .sort((a, b) => a - b)[0];
+    if (next === undefined) break;
+    const wait = next - now + 5000; // a few seconds after the start
+    console.log(`on-time: waiting ${Math.round(wait / 1000)}s for a drop starting ${new Date(next).toISOString()}`);
+    await sleep(wait);
+    if (await runLive(events, badges, announced)) changed = true;
+  }
+  if (!changed) console.log("on-time: no known drops start before the next run");
+  return changed;
+}
+
+function saveAnnounced(announced) {
+  fs.writeFileSync(
+    path.join(OUT_DIR, "announced.json"),
+    JSON.stringify({
+      detected: announced.detected || [],
+      live: announced.live || [],
+      emotes: announced.emotes || [],
+      events: announced.events || {},
+    }, null, 1) + "\n"
+  );
+  console.log("updated announced.json");
+}
+
 async function main() {
   const badges = readJson("global-badges.json", { data: [] });
   const events = enrichEvents(readJson("auto-events.json", []), badges, loadAvailability());
@@ -509,26 +550,19 @@ async function main() {
     catch (e) { console.error(`${label} failed: ${e.message}`); return false; }
   };
 
+  if (process.argv.includes("--on-time")) {
+    if (await safe("on-time", () => runOnTime(events, badges, announced))) saveAnnounced(announced);
+    return;
+  }
+
   // Scheduled events first, so "Now live" can link to the created event.
   const c = await safe("scheduled-events", () => runScheduledEvents(events, badges, announced));
   const a = await safe("badges", () => runBadges(events, badges, announced));
   const l = await safe("live", () => runLive(events, badges, announced));
   const b = await safe("emotes", () => runEmotes(emotes, announced));
 
-  if (a || b || c || l) {
-    fs.writeFileSync(
-      path.join(OUT_DIR, "announced.json"),
-      JSON.stringify({
-        detected: announced.detected || [],
-        live: announced.live || [],
-        emotes: announced.emotes || [],
-        events: announced.events || {},
-      }, null, 1) + "\n"
-    );
-    console.log("updated announced.json");
-  } else {
-    console.log("no new announcements");
-  }
+  if (a || b || c || l) saveAnnounced(announced);
+  else console.log("no new announcements");
 }
 
 main().catch((err) => {

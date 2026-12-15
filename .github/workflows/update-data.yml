@@ -12,10 +12,16 @@ on:
 permissions:
   contents: write
 
+# One run at a time: a run that is waiting to announce a drop on time finishes
+# before the next one starts, so nothing is announced twice.
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -51,3 +57,22 @@ jobs:
           git add -A
           git diff --cached --quiet || git commit -m "Update Twitch data"
           git push
+      - name: Announce drops that start before the next run (on time)
+        run: node scripts/notify-discord.js --on-time
+        env:
+          DISCORD_WEBHOOK_BADGES: ${{ secrets.DISCORD_WEBHOOK_BADGES }}
+          DISCORD_WEBHOOK_EVENTS: ${{ secrets.DISCORD_WEBHOOK_EVENTS }}
+          DISCORD_WEBHOOK_EMOTES: ${{ secrets.DISCORD_WEBHOOK_EMOTES }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_ROLE_EVENTS: ${{ secrets.DISCORD_ROLE_EVENTS }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+      - name: Save on-time announcements
+        run: |
+          git add api/announced.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record on-time announcements"
+            git push || (git pull --rebase && git push)
+          fi
