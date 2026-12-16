@@ -14229,6 +14229,18 @@ const BADGE_AVAILABILITY = {
            "href": ""
          }
        ]
+     },
+     {
+       "start": "2026-12-16T21:00Z",
+       "end": "2026-12-16T23:54Z",
+       "subscription": true,
+       "subscriptionGift": true,
+       "bits": false,
+       "watch": false,
+       "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
      }
    ]
  },
@@ -15510,6 +15522,23 @@ const BADGE_AVAILABILITY = {
        "bits": false,
        "watch": false,
        "watchMinutes": 0,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false
+     }
+   ]
+ },
+ "proto-man": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-16T21:00Z",
+       "end": "2026-12-16T23:54Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 15,
        "clip": false,
        "turbo": false,
        "twitchcon": false
