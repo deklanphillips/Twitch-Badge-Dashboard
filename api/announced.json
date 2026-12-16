@@ -509,7 +509,8 @@
   "the-cube",
   "epic-gifter-2026",
   "ultimate-gifter-2026",
-  "ultra-gifter-2026"
+  "ultra-gifter-2026",
+  "proto-man"
  ],
  "live": [
   "two-point-museum",
@@ -2380,24 +2381,24 @@
   },
   "set:epic-gifter-2026": {
    "id": "1582427062030049344",
-   "start": 1797552000000,
-   "end": 1798761599000,
+   "start": 1797616800000,
+   "end": 1798790340000,
    "name": "Epic Gifter 2026",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by reaching Level 1 on a streamer’s Gifting Counter during Bonus Round 2026."
   },
   "set:ultimate-gifter-2026": {
    "id": "1582427068069711952",
-   "start": 1797552000000,
-   "end": 1798761599000,
+   "start": 1797616800000,
+   "end": 1798790340000,
    "name": "Ultimate Gifter 2026",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by reaching Level 9 on a streamer’s Gifting Counter during Bonus Round 2026."
   },
   "set:ultra-gifter-2026": {
    "id": "1582427075418132480",
-   "start": 1797552000000,
-   "end": 1798761599000,
+   "start": 1797616800000,
+   "end": 1798790340000,
    "name": "Ultra Gifter 2026",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by reaching Level 6 on a streamer’s Gifting Counter during Bonus Round 2026."
