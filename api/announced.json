@@ -2402,6 +2402,14 @@
    "name": "Ultra Gifter 2026",
    "requirement": "Sub or gift sub",
    "description": "This badge was earned by reaching Level 6 on a streamer’s Gifting Counter during Bonus Round 2026."
+  },
+  "set:chijiko": {
+   "id": "1582826208402473080",
+   "start": 1797483600000,
+   "end": 1798703880000,
+   "name": "Chijiko",
+   "requirement": "Sub or gift sub",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Nioh 3 category during the 10th anniversary of the Nioh franchise!"
   }
  }
 }
