@@ -15544,5 +15544,28 @@ const BADGE_AVAILABILITY = {
        "twitchcon": false
      }
    ]
+ },
+ "marvel-rivals-frogjolnir": {
+   "added": null,
+   "avail": [
+     {
+       "start": "2026-12-18T00:00:00Z",
+       "end": "2026-12-31T23:59:59Z",
+       "subscription": false,
+       "subscriptionGift": false,
+       "bits": false,
+       "watch": true,
+       "watchMinutes": 120,
+       "clip": false,
+       "turbo": false,
+       "twitchcon": false,
+       "categories": [
+         {
+           "name": "Marvel Rivals",
+           "href": ""
+         }
+       ]
+     }
+   ]
  }
 };
