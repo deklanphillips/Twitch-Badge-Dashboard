@@ -244,6 +244,44 @@ async function load() {
           availSection.append(whereWrap);
         }
 
+        // Full objectives, numbered like StreamDatabase ("1. … 2. …"), with
+        // links to any badge that has to be unlocked first.
+        const steps = objectiveSteps(a);
+        if (steps.length) {
+          const box = document.createElement("div");
+          box.className = "objectives";
+          const lbl = document.createElement("p");
+          lbl.className = "detail-label";
+          lbl.textContent = "How to earn";
+          const ol = document.createElement("ol");
+          ol.className = "obj-list";
+          for (const st of steps) {
+            const li = document.createElement("li");
+            if (st.unlock.length && /^Unlock /.test(st.text)) {
+              li.append("Unlock ");
+              st.unlock.forEach((u, i) => {
+                if (i) li.append(" or ");
+                const link = document.createElement("a");
+                link.className = "detail-link";
+                link.href = badgePath(u.set, "1");
+                link.textContent = u.title;
+                li.append(link);
+              });
+            } else {
+              li.textContent = st.text;
+            }
+            ol.append(li);
+          }
+          box.append(lbl, ol);
+          if (a.chance > 1) {
+            const note = document.createElement("p");
+            note.className = "obj-note";
+            note.textContent = `1 in ${a.chance} chance to unlock`;
+            box.append(note);
+          }
+          availSection.append(box);
+        }
+
         const grid = document.createElement("div");
         grid.className = "avail-grid";
         grid.append(

@@ -1,5 +1,7 @@
 const params = new URLSearchParams(location.search);
-const groupId = params.get("id");
+// Old campaign ids that were folded into a bigger campaign still resolve.
+const requestedId = params.get("id");
+const groupId = (typeof AUTO_GROUP_ALIASES !== "undefined" && AUTO_GROUP_ALIASES[requestedId]) || requestedId;
 
 const detail = document.getElementById("groupDetail");
 const statusMessage = document.getElementById("statusMessage");
@@ -87,7 +89,27 @@ async function load() {
       : "";
 
     const list = document.getElementById("tierList");
+    // List badges by evolution line (one StreamDatabase event each) when the
+    // campaign spans several lines; earliest stage first within a line.
+    const lines = typeof AUTO_BADGE_LINES !== "undefined" ? AUTO_BADGE_LINES : {};
+    const lineName = (m) => (lines[m.badge.set] && lines[m.badge.set].line) || "";
+    const stageOf = (m) => (lines[m.badge.set] && lines[m.badge.set].stage) || 0;
+    const lineNames = [...new Set(members.map(lineName))];
+    const byLine = lineNames.length > 1;
+    if (byLine) {
+      const firstIdx = (n) => members.findIndex((m) => lineName(m) === n);
+      lineNames.sort((x, y) => (x ? 0 : 1) - (y ? 0 : 1) || firstIdx(x) - firstIdx(y) || x.localeCompare(y));
+      members.sort((x, y) => lineNames.indexOf(lineName(x)) - lineNames.indexOf(lineName(y)) || stageOf(x) - stageOf(y));
+    }
+    let currentLine = null;
     for (const m of members) {
+      if (byLine && lineName(m) !== currentLine) {
+        currentLine = lineName(m);
+        const h = document.createElement("h2");
+        h.className = "group-line";
+        h.textContent = currentLine || "Other badges";
+        list.append(h);
+      }
       const row = document.createElement("a");
       row.className = "group-tier";
       row.href = badgePath(m.badge.set, m.badge.version);

@@ -11867,6 +11867,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "wartortle",
+                 "title": "Wartortle"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Just Chatting",
@@ -11966,6 +11986,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "charmeleon",
+                 "title": "Charmeleon"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Just Chatting",
@@ -12065,6 +12105,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "charmander",
+                 "title": "Charmander"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Just Chatting",
@@ -12164,6 +12224,34 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "end": "2026-10-24T23:59Z"
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 2
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "DJs",
@@ -12263,6 +12351,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "haunter",
+                 "title": "Haunter"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Just Chatting",
@@ -12362,6 +12470,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "gastly",
+                 "title": "Gastly"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Just Chatting",
@@ -12461,6 +12589,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "bulbasaur",
+                 "title": "Bulbasaur"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "DJs",
@@ -12560,6 +12708,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "pichu",
+                 "title": "Pichu"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Just Chatting",
@@ -12659,6 +12827,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "ivysaur",
+                 "title": "Ivysaur"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Just Chatting",
@@ -12758,6 +12946,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "squirtle",
+                 "title": "Squirtle"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Just Chatting",
@@ -13630,6 +13838,14 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 60
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Old School RuneScape",
@@ -13653,6 +13869,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Fallout 76",
@@ -13676,6 +13906,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "World of Tanks",
@@ -13699,6 +13943,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "ACE COMBAT 8: WINGS OF THEVE",
@@ -13768,6 +14026,14 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 60
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "RuneScape: Dragonwilds",
@@ -13791,6 +14057,14 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 15
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Escape from Tarkov",
@@ -13814,6 +14088,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 2
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 2
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Sea of Thieves",
@@ -13837,6 +14125,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 3
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Sea of Thieves",
@@ -13934,6 +14236,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Rust",
@@ -13980,6 +14296,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "ELDEN RING",
@@ -14003,6 +14333,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Two Point Museum",
@@ -14026,6 +14370,14 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 30
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Two Point Museum",
@@ -14095,6 +14447,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Marvel Rivals",
@@ -14118,6 +14484,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "AION 2",
@@ -14141,6 +14521,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Nioh 3",
@@ -14187,6 +14581,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Street Fighter 6",
@@ -14240,7 +14648,21 @@ const BADGE_AVAILABILITY = {
        "watchMinutes": 0,
        "clip": false,
        "turbo": false,
-       "twitchcon": false
+       "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ]
      }
    ]
  },
@@ -14258,6 +14680,14 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 30
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "The Merlies",
@@ -14281,6 +14711,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Warframe",
@@ -14304,6 +14748,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Dungeons & Dragons",
@@ -14327,6 +14785,14 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 30
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Dungeons & Dragons",
@@ -14356,6 +14822,14 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 30
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Warframe",
@@ -14379,6 +14853,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Gran Turismo 7",
@@ -14402,6 +14890,20 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "ARC Raiders",
@@ -14425,6 +14927,14 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 30
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "ARC Raiders",
@@ -14476,7 +14986,27 @@ const BADGE_AVAILABILITY = {
        "watchMinutes": 20,
        "clip": false,
        "turbo": false,
-       "twitchcon": false
+       "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "purple-recap",
+                 "title": "Purple Recap"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 2
+           }
+         ]
+       ]
      }
    ]
  },
@@ -14493,7 +15023,27 @@ const BADGE_AVAILABILITY = {
        "watchMinutes": 20,
        "clip": false,
        "turbo": false,
-       "twitchcon": false
+       "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "silver-recap",
+                 "title": "Silver Recap"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 2
+           }
+         ]
+       ]
      }
    ]
  },
@@ -14510,7 +15060,14 @@ const BADGE_AVAILABILITY = {
        "watchMinutes": 0,
        "clip": false,
        "turbo": false,
-       "twitchcon": false
+       "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_recap"
+           }
+         ]
+       ]
      }
    ]
  },
@@ -14528,6 +15085,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "prinplup",
+                 "title": "Prinplup"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Pokémon FireRed/LeafGreen",
@@ -14635,6 +15212,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "psyduck",
+                 "title": "Psyduck"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Pokémon FireRed/LeafGreen",
@@ -14742,6 +15339,35 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "end": "2027-01-01T06:00Z"
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 2
+           }
+         ]
+       ],
+       "chance": 3,
        "categories": [
          {
            "name": "Pokémon FireRed/LeafGreen",
@@ -14849,6 +15475,22 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "end": "2027-01-01T06:00Z"
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 2
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Pokémon FireRed/LeafGreen",
@@ -14956,6 +15598,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "piplup",
+                 "title": "Piplup"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Pokémon FireRed/LeafGreen",
@@ -15063,6 +15725,35 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "end": "2027-01-01T06:00Z"
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 2
+           }
+         ]
+       ],
+       "chance": 3,
        "categories": [
          {
            "name": "Pokémon FireRed/LeafGreen",
@@ -15170,6 +15861,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "slowpoke",
+                 "title": "Slowpoke"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Pokémon FireRed/LeafGreen",
@@ -15277,6 +15988,35 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_subscription",
+             "tier": 1,
+             "amount": 1
+           },
+           {
+             "type": "twitch_gift_subscription",
+             "tier": 1,
+             "amount": 1
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "end": "2027-01-01T06:00Z"
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 2
+           }
+         ]
+       ],
+       "chance": 3,
        "categories": [
          {
            "name": "Pokémon FireRed/LeafGreen",
@@ -15384,6 +16124,26 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_unlock",
+             "unlock": [
+               {
+                 "set": "munchlax",
+                 "title": "Munchlax"
+               }
+             ]
+           }
+         ],
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 20,
+             "days": 3
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Pokémon FireRed/LeafGreen",
@@ -15490,7 +16250,17 @@ const BADGE_AVAILABILITY = {
        "watchMinutes": 0,
        "clip": false,
        "turbo": false,
-       "twitchcon": false
+       "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_gift_sub_level_counter",
+             "tier": 1,
+             "amount": 1,
+             "level": 1
+           }
+         ]
+       ]
      }
    ]
  },
@@ -15507,7 +16277,17 @@ const BADGE_AVAILABILITY = {
        "watchMinutes": 0,
        "clip": false,
        "turbo": false,
-       "twitchcon": false
+       "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_gift_sub_level_counter",
+             "tier": 1,
+             "amount": 1,
+             "level": 9
+           }
+         ]
+       ]
      }
    ]
  },
@@ -15524,7 +16304,17 @@ const BADGE_AVAILABILITY = {
        "watchMinutes": 0,
        "clip": false,
        "turbo": false,
-       "twitchcon": false
+       "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_gift_sub_level_counter",
+             "tier": 1,
+             "amount": 1,
+             "level": 6
+           }
+         ]
+       ]
      }
    ]
  },
@@ -15559,6 +16349,14 @@ const BADGE_AVAILABILITY = {
        "clip": false,
        "turbo": false,
        "twitchcon": false,
+       "objectives": [
+         [
+           {
+             "type": "twitch_watch",
+             "minutes": 120
+           }
+         ]
+       ],
        "categories": [
          {
            "name": "Marvel Rivals",

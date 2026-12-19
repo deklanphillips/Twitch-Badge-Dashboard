@@ -158,6 +158,10 @@ function groupEvents(events) {
       out.push(g);
     }
     if (e.badge) g._badges.push({ set: e.badge.set, version: e.badge.version });
+    // A campaign can mix ways to earn (evolution chains): list each once.
+    g._reqs = g._reqs || [];
+    if (e.requirement && !g._reqs.includes(e.requirement)) g._reqs.push(e.requirement);
+    g.requirement = g._reqs.length > 2 ? `${g._reqs.slice(0, 2).join(" / ")} / …` : g._reqs.join(" / ");
     if (Date.parse(e.start) < Date.parse(g.start)) g.start = e.start;
     if (e.end && (!g.end || Date.parse(e.end) > Date.parse(g.end))) g.end = e.end;
   }

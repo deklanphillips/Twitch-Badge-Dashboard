@@ -767,6 +767,12 @@ a.badge-tile:hover { transform: translateY(-3px); border-color: var(--purple); }
   font-size: 0.95rem;
 }
 .tier-list { display: flex; flex-direction: column; }
+.group-line { margin: 22px 0 6px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+.group-line:first-child { margin-top: 4px; }
+.objectives { margin: 12px 0 4px; }
+.obj-list { margin: 4px 0 0; padding-left: 1.3em; font-size: 0.92rem; line-height: 1.55; }
+.obj-list li { margin: 3px 0; }
+.obj-note { margin: 6px 0 0; font-size: 0.85rem; color: var(--text-muted); }
 .group-tier {
   display: flex;
   align-items: center;

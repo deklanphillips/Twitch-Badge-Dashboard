@@ -70,6 +70,13 @@ function parseSnapshot(htmlPath) {
           bits: !!a.bits, watch: !!a.watch, watchMinutes: a.watch_minutes || 0,
           clip: !!a.clip, turbo: !!a.turbo, twitchcon: !!a.twitchcon,
         };
+        // Full objective list, as StreamDatabase shows it ("1. … • 2. …"):
+        // each inner list is one numbered objective whose items are
+        // alternatives ("sub or gift a sub"). Kept small and free of
+        // contributor details. twitch_unlock = needs another badge first.
+        const objectives = (a.objectives || []).map((grp) => (grp || []).map(cleanObjective).filter(Boolean)).filter((g) => g.length);
+        if (objectives.length) o.objectives = objectives;
+        if (a.chance_denominator > 1) o.chance = a.chance_denominator;
         const cats = (a.categories || []).map((c) => ({ name: c.game?.name || c.category?.name || "", href: c.href || "" })).filter((c) => c.name);
         if (cats.length) o.categories = cats;
         const chans = (a.channels || []).map((c) => ({ name: c.user?.display_name || c.user?.login || "", href: "https://www.twitch.tv/" + (c.user?.login || "") })).filter((c) => c.name);
@@ -91,8 +98,22 @@ function parseSnapshot(htmlPath) {
   return out;
 }
 
-// Pull the campaign bundles from an Events snapshot: each StreamDatabase event
-// groups the badges that belong to one campaign. Returns [{ sets, label }].
+function cleanObjective(o) {
+  if (!o || !o.type) return null;
+  const c = { type: o.type };
+  for (const k of ["minutes", "days", "tier", "amount", "level"]) if (o[k] != null) c[k] = o[k];
+  if (o.end_at_date) c.end = o.end_at_date + "T" + (o.end_at_time || "00:00") + "Z";
+  if (Array.isArray(o.twitch_global_chat_badges)) {
+    c.unlock = o.twitch_global_chat_badges
+      .map((b) => ({ set: b.set_id, title: (b.version && b.version.title) || b.set_id }))
+      .filter((b) => b.set);
+  }
+  return c;
+}
+
+// Pull every StreamDatabase event from an Events snapshot. Each event is one
+// campaign bundle (often one evolution line). Returns
+// [{ label, start, catKey, badges: [{ set, needs: [set_id…] }] }].
 // Safe/best-effort: unknown structure yields []. (Global Badges exports have no
 // events, so they produce no bundles.)
 function parseEventBundles(htmlPath) {
@@ -111,20 +132,35 @@ function parseEventBundles(htmlPath) {
     if (!Array.isArray(events)) return [];
     const bundles = [];
     for (const ev of events) {
-      const sets = (ev.twitch_global_badges || [])
-        .map((b) => b.current && b.current.set_id)
-        .filter(Boolean);
-      if (sets.length < 2) continue; // a campaign needs at least two badges
-      // Best-effort human label from whatever name field the event carries.
-      const label = [ev.name, ev.title, ev.slug, ev.event && ev.event.name]
-        .find((x) => typeof x === "string" && x.trim()) || null;
-      bundles.push({ sets, label: label ? label.trim() : null });
+      const badges = (ev.twitch_global_badges || []).filter((b) => b.current && b.current.set_id).map((b) => {
+        const a = (b.availability || [])[0] || {};
+        const needs = (a.objectives || []).flat()
+          .filter((o) => o && o.type === "twitch_unlock")
+          .flatMap((o) => (o.twitch_global_chat_badges || []).map((x) => x.set_id))
+          .filter(Boolean);
+        const cats = (a.categories || []).map((c) => (c.game && c.game.name) || (c.category && c.category.name)).filter(Boolean).sort();
+        const start = a.start_at_date ? a.start_at_date + "T" + (a.start_at_time || "00:00") : null;
+        return { set: b.current.set_id, needs, start, cats };
+      });
+      if (!badges.length) continue;
+      const label = [ev.title, ev.name, ev.slug].find((x) => typeof x === "string" && x.trim()) || null;
+      // A bundle's "drop" identity: shared start time + identical category list.
+      const first = badges[0];
+      const same = badges.every((b) => b.start === first.start && b.cats.join("|") === first.cats.join("|"));
+      bundles.push({
+        label: label ? label.trim() : null,
+        badges,
+        start: same ? first.start : null,
+        catKey: same && first.cats.length ? first.cats.join("|") : null,
+        cats: first.cats,
+      });
     }
     return bundles;
   } catch { return []; }
 }
 
-// Which earn-requirement a badge uses — badges only group with others sharing it.
+// Which earn-requirement a badge uses — independent badges only group with
+// others sharing it. Badges in an evolution chain ignore this (see below).
 function requirementKey(entry) {
   const a = entry && entry.avail && entry.avail[0];
   if (!a) return null;
@@ -132,56 +168,133 @@ function requirementKey(entry) {
   if (a.watch) return "watch";
   if (a.bits) return "bits";
   if (a.twitchcon) return "attend";
-  return null;
+  const t = a.objectives && a.objectives[0] && a.objectives[0][0] && a.objectives[0][0].type;
+  return t || null;
 }
 
 const slugify = (s) => String(s || "").toLowerCase().replace(/["'‘’]+/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const md5 = (s) => crypto.createHash("md5").update(s).digest("hex").slice(0, 8);
 
-// Build auto-groups.js: within each campaign bundle, group the badges that
-// share a requirement (>=2 of them) into one timeline bar. Deterministic so an
-// unchanged catalog produces an identical file (no spurious diffs).
+// Build auto-groups.js. The rule, per StreamDatabase event:
+//   1. Evolution chains stay together: a badge that needs another one in the
+//      same event unlocked first (Slowbro needs Slowpoke) is one unit with it.
+//   2. Independent badges split by requirement (Alien Isolation: one watch
+//      badge, one sub badge -> separate).
+//   3. Events that are the same drop (same start time AND identical category
+//      list) and resolve to a single unit merge into one campaign bar
+//      (e.g. the Pokémon evolution lines), each event kept as a "line".
+// A bar needs >= 2 badges. Deterministic, so an unchanged snapshot produces an
+// identical file. Also writes, for every badge in any event, which line it is
+// in and its stage, so campaign pages can list badges by evolution line.
 function writeAutoGroups(merged, bundles) {
-  const setToGroup = {};
-  const labels = {};
+  const units = [];            // { sets, rq, bundle }
+  const lineOf = {};           // set -> { line, stage }
   for (const bundle of bundles) {
+    const inBundle = new Set(bundle.badges.map((b) => b.set));
+    // Union-find over unlock links inside this event.
+    const parent = {};
+    const find = (x) => (parent[x] === x ? x : (parent[x] = find(parent[x])));
+    for (const b of bundle.badges) parent[b.set] = b.set;
+    for (const b of bundle.badges) for (const n of b.needs) if (inBundle.has(n)) parent[find(b.set)] = find(n);
+    // Stage = how many in-event unlocks deep a badge is (root = 0).
+    const needsOf = Object.fromEntries(bundle.badges.map((b) => [b.set, b.needs.filter((n) => inBundle.has(n))]));
+    const stage = (s, seen = new Set()) => (seen.has(s) || !needsOf[s].length ? 0 : 1 + Math.max(...needsOf[s].map((n) => stage(n, new Set([...seen, s])))));
+    for (const b of bundle.badges) lineOf[b.set] = { line: bundle.label || "Campaign", stage: stage(b.set) };
+
+    const comps = {};
+    for (const b of bundle.badges) (comps[find(b.set)] = comps[find(b.set)] || []).push(b.set);
+    // Chains (2+ linked badges) are one unit each; independent badges pool by requirement.
     const byReq = {};
-    for (const set of bundle.sets) {
-      const rq = requirementKey(merged[set]);
-      if (!rq) continue;
-      (byReq[rq] = byReq[rq] || []).push(set);
-    }
-    for (const [rq, sets] of Object.entries(byReq)) {
-      if (sets.length < 2) continue; // need >=2 badges sharing the requirement
-      sets.sort();
-      // Stable id from the member set + requirement, independent of label.
-      const gid = "auto-" + crypto.createHash("md5").update(sets.join(",") + "|" + rq).digest("hex").slice(0, 8);
-      // Label: the event name, else the shared category, else a generic name.
-      let label = bundle.label;
-      if (!label) {
-        const cats = sets.map((s) => merged[s]?.avail?.[0]?.categories?.[0]?.name).filter(Boolean);
-        label = cats.sort((a, b) =>
-          cats.filter((c) => c === b).length - cats.filter((c) => c === a).length)[0] || "Campaign";
+    const bundleUnits = [];
+    for (const sets of Object.values(comps)) {
+      if (sets.length > 1) {
+        const root = sets.find((s) => !needsOf[s].length) || sets[0];
+        bundleUnits.push({ sets, rq: requirementKey(merged[root]) || "chain" });
+      } else {
+        const rq = requirementKey(merged[sets[0]]);
+        if (!rq) continue;
+        (byReq[rq] = byReq[rq] || []).push(sets[0]);
       }
-      labels[gid] = label;
-      for (const set of sets) setToGroup[set] = gid;
     }
+    for (const [rq, sets] of Object.entries(byReq)) bundleUnits.push({ sets, rq });
+    for (const u of bundleUnits) units.push({ ...u, bundle, single: bundleUnits.length === 1 });
   }
 
-  const sortedSets = Object.keys(setToGroup).sort();
-  const groupsObj = {};
-  for (const s of sortedSets) groupsObj[s] = setToGroup[s];
-  const labelsObj = {};
-  for (const g of Object.keys(labels).sort()) labelsObj[g] = labels[g];
+  const setToGroup = {}, labels = {}, aliases = {};
+  const unitId = (u) => "auto-" + md5([...u.sets].sort().join(",") + "|" + u.rq);
+  const label = (u) => u.bundle.label ||
+    (merged[u.sets[0]]?.avail?.[0]?.categories?.[0]?.name) || "Campaign";
 
+  // Step 3: merge single-unit events that are the same drop.
+  const byDrop = {};
+  for (const u of units) {
+    if (u.single && u.bundle.start && u.bundle.catKey) {
+      const k = u.bundle.start + "|" + u.bundle.catKey;
+      (byDrop[k] = byDrop[k] || []).push(u);
+    }
+  }
+  const merged_ = new Set();
+  for (const group of Object.values(byDrop)) {
+    if (group.length < 2) continue;
+    const sets = [...new Set(group.flatMap((u) => u.sets))].sort();
+    if (sets.length < 2) continue;
+    const gid = "auto-" + md5(sets.join(",") + "|drop");
+    // Name it after the word most category names start with ("Pokémon"),
+    // plus the month it starts; else the first event's title.
+    const firstWords = {};
+    for (const c of group[0].bundle.cats) { const w = c.split(/[\s:]/)[0]; firstWords[w] = (firstWords[w] || 0) + 1; }
+    const top = Object.entries(firstWords).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    const month = new Date(group[0].bundle.start + "Z").toLocaleString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+    labels[gid] = top.length && top[0][1] >= 2 && (top.length < 2 || top[0][1] > top[1][1])
+      ? `${top[0][0]} (${month})` : `${label(group[0])} (${month})`;
+    for (const s of sets) setToGroup[s] = gid;
+    for (const u of group) { merged_.add(u); if (u.sets.length >= 2) aliases[unitId(u)] = gid; }
+  }
+  // Everything else: one bar per unit with >= 2 badges.
+  for (const u of units) {
+    if (merged_.has(u) || u.sets.length < 2) continue;
+    const gid = unitId(u);
+    labels[gid] = label(u);
+    for (const s of u.sets) setToGroup[s] = gid;
+  }
+
+  // Keep old campaign links working: any group id from the previous file that
+  // no longer exists points at the new group most of its badges moved to.
+  try {
+    const prevSrc = fs.readFileSync(path.join(__dirname, "..", "auto-groups.js"), "utf8");
+    const prev = new Function(prevSrc + "; return { g: AUTO_BADGE_GROUPS, a: typeof AUTO_GROUP_ALIASES === 'undefined' ? {} : AUTO_GROUP_ALIASES };")();
+    const members = {};
+    for (const [set, gid] of Object.entries(prev.g)) (members[gid] = members[gid] || []).push(set);
+    for (const [gid, sets] of Object.entries(members)) {
+      if (labels[gid] || aliases[gid]) continue;
+      const votes = {};
+      for (const s of sets) if (setToGroup[s]) votes[setToGroup[s]] = (votes[setToGroup[s]] || 0) + 1;
+      const best = Object.entries(votes).sort((x, y) => y[1] - x[1])[0];
+      if (best) aliases[gid] = best[0];
+    }
+    for (const [oldId, target] of Object.entries(prev.a)) {
+      if (labels[oldId] || aliases[oldId]) continue;
+      if (labels[target]) aliases[oldId] = target;
+      else if (aliases[target]) aliases[oldId] = aliases[target];
+    }
+  } catch { /* first run or unreadable file: nothing to carry over */ }
+
+  const sortObj = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]]));
   const body =
     "// AUTO-GENERATED by scripts/merge-availability.js — do not edit by hand.\n" +
-    "// Campaign groupings derived from StreamDatabase event bundles: badges in\n" +
-    "// the same event that share a requirement collapse into one timeline bar.\n" +
+    "// Campaign groupings derived from StreamDatabase events: evolution chains\n" +
+    "// stay together, independent badges split by requirement, and events that\n" +
+    "// are the same drop (same start + categories) share one bar.\n" +
     "// Hand-curated overrides live in groups.js and take precedence.\n" +
-    "const AUTO_BADGE_GROUPS = " + JSON.stringify(groupsObj, null, 2) + ";\n" +
-    "const AUTO_GROUP_LABELS = " + JSON.stringify(labelsObj, null, 2) + ";\n";
+    "const AUTO_BADGE_GROUPS = " + JSON.stringify(sortObj(setToGroup), null, 2) + ";\n" +
+    "const AUTO_GROUP_LABELS = " + JSON.stringify(sortObj(labels), null, 2) + ";\n" +
+    "// Old group ids that were folded into a campaign, so shared links still work.\n" +
+    "const AUTO_GROUP_ALIASES = " + JSON.stringify(sortObj(aliases), null, 2) + ";\n" +
+    "// Which StreamDatabase event (evolution line) each badge belongs to, and its\n" +
+    "// stage in that line (0 = first). Campaign pages list badges by line.\n" +
+    "const AUTO_BADGE_LINES = " + JSON.stringify(sortObj(lineOf)) + ";\n";
   fs.writeFileSync(path.join(__dirname, "..", "auto-groups.js"), body);
-  console.log(`auto-groups: ${Object.keys(labelsObj).length} group(s), ${sortedSets.length} badge(s)`);
+  console.log(`auto-groups: ${Object.keys(labels).length} group(s), ${Object.keys(setToGroup).length} badge(s)`);
 }
 
 function main() {
@@ -215,6 +328,8 @@ function main() {
       if (!m.start && old.start) m.start = old.start;
       if (!m.end && old.end) m.end = old.end;
       if (!m.watchMinutes && old.watchMinutes) m.watchMinutes = old.watchMinutes;
+      if (!m.objectives && old.objectives) m.objectives = old.objectives;
+      if (!m.chance && old.chance) m.chance = old.chance;
       if ((!m.categories || !m.categories.length) && old.categories && old.categories.length) m.categories = old.categories;
       // Don't retain an old channel list when the new window is broad-channel
       // (thousands of eligible channels) — that campaign links to our stream.

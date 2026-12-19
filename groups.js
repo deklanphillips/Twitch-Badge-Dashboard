@@ -8,8 +8,9 @@
 // The EWC watch tiers are grouped in api/auto-events.json already.
 // Both app.js (timeline) and group.js (campaign page) read this.
 const BADGE_GROUPS = {
-  // Pokémon — kept together as one campaign even though gastly is sub-only
-  // and the rest are watch-time (hand-curated exception to the same-req rule).
+  // Pokémon (October 2026). The automatic rule now groups this drop the same
+  // way (evolution chains stay together); kept so the existing
+  // /group?id=pokemon-2026 link keeps working.
   pikachu: "pokemon-2026", charizard: "pokemon-2026", charmeleon: "pokemon-2026",
   blastoise: "pokemon-2026", wartortle: "pokemon-2026", venusaur: "pokemon-2026",
   ivysaur: "pokemon-2026", haunter: "pokemon-2026", gengar: "pokemon-2026",
@@ -21,6 +22,6 @@ const BADGE_GROUPS = {
 };
 
 const GROUP_LABELS = {
-  "pokemon-2026": "Pokémon",
+  "pokemon-2026": "Pokémon (October 2026)",
   "twitchcon-sd-2026": "TwitchCon San Diego 2026",
 };
