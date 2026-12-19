@@ -5,7 +5,7 @@ const channelInput = document.getElementById("channelInput");
 const channelHeading = document.getElementById("channelHeading");
 const quickChannels = document.getElementById("quickChannels");
 
-const SUGGESTED_CHANNELS = ["ishowspeed", "kaicenat", "xqc", "gamesdonequick", "pokimane", "bigbeno03", "missionaryjorbo", "officialdmo", "jackeydavis", "angryginge13", "coreydarbo"];
+const SUGGESTED_CHANNELS = ["ishowspeed", "kaicenat", "xqc", "gamesdonequick", "pokimane", "bigbeno03", "missionaryjorbo", "officialdmo", "angryginge13", "coreydarbo"];
 
 function showStatus(text) {
   statusMessage.textContent = text;
