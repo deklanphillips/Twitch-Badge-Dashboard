@@ -16,7 +16,7 @@ function objectiveSteps(win) {
   const fmtDate = (iso) => new Date(iso).toLocaleString(undefined, { month: "long", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" });
   const one = (o) => {
     switch (o.type) {
-      case "twitch_subscription": return `subscribe (Tier ${o.tier || 1})`;
+      case "twitch_subscription": return o.amount > 1 ? `buy ${o.amount} Tier ${o.tier || 1} subs` : `subscribe (Tier ${o.tier || 1})`;
       case "twitch_gift_subscription": return o.amount > 1 ? `gift ${o.amount} Tier ${o.tier || 1} subs` : `gift a Tier ${o.tier || 1} sub`;
       case "twitch_gift_sub_level_counter": return `reach gift sub level ${o.level || 1}`;
       case "twitch_watch": {

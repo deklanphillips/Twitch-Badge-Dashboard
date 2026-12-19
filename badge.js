@@ -208,42 +208,7 @@ async function load() {
           availSection.append(chips);
         }
 
-        for (const place of [...(a.categories || []), ...(a.channels || [])]) {
-          const isChannel = a.channels && a.channels.includes(place);
-          const whereWrap = document.createElement("div");
-          whereWrap.className = "where-earn";
-          const whereLabel = document.createElement("p");
-          whereLabel.className = "detail-label";
-          whereLabel.textContent = isChannel ? "Earned on channel" : "Earned in category";
-          const whereLink = document.createElement("a");
-          whereLink.className = "where-link";
-          // Channels keep their real profile URL; categories are rebuilt from
-          // the name so an unreliable upstream slug can't 404.
-          whereLink.href = isChannel ? place.href : twitchCategoryUrl(place.name);
-          whereLink.target = "_blank";
-          whereLink.rel = "noopener";
-          whereLink.textContent = `${place.name} ↗`;
-          whereWrap.append(whereLabel, whereLink);
-          availSection.append(whereWrap);
-        }
-
-        // Campaigns with a huge eligible-channel list link to our own stream.
-        if (a.broadChannels) {
-          const whereWrap = document.createElement("div");
-          whereWrap.className = "where-earn";
-          const whereLabel = document.createElement("p");
-          whereLabel.className = "detail-label";
-          whereLabel.textContent = "Watch on Twitch";
-          const whereLink = document.createElement("a");
-          whereLink.className = "where-link";
-          whereLink.href = "https://www.twitch.tv/transforms";
-          whereLink.target = "_blank";
-          whereLink.rel = "noopener";
-          whereLink.textContent = "twitch.tv/transforms ↗";
-          whereWrap.append(whereLabel, whereLink);
-          availSection.append(whereWrap);
-        }
-
+        // Shown right under the dates, before the (often long) category list.
         // Full objectives, numbered like StreamDatabase ("1. … 2. …"), with
         // links to any badge that has to be unlocked first.
         const steps = objectiveSteps(a);
@@ -280,6 +245,42 @@ async function load() {
             box.append(note);
           }
           availSection.append(box);
+        }
+
+        for (const place of [...(a.categories || []), ...(a.channels || [])]) {
+          const isChannel = a.channels && a.channels.includes(place);
+          const whereWrap = document.createElement("div");
+          whereWrap.className = "where-earn";
+          const whereLabel = document.createElement("p");
+          whereLabel.className = "detail-label";
+          whereLabel.textContent = isChannel ? "Earned on channel" : "Earned in category";
+          const whereLink = document.createElement("a");
+          whereLink.className = "where-link";
+          // Channels keep their real profile URL; categories are rebuilt from
+          // the name so an unreliable upstream slug can't 404.
+          whereLink.href = isChannel ? place.href : twitchCategoryUrl(place.name);
+          whereLink.target = "_blank";
+          whereLink.rel = "noopener";
+          whereLink.textContent = `${place.name} ↗`;
+          whereWrap.append(whereLabel, whereLink);
+          availSection.append(whereWrap);
+        }
+
+        // Campaigns with a huge eligible-channel list link to our own stream.
+        if (a.broadChannels) {
+          const whereWrap = document.createElement("div");
+          whereWrap.className = "where-earn";
+          const whereLabel = document.createElement("p");
+          whereLabel.className = "detail-label";
+          whereLabel.textContent = "Watch on Twitch";
+          const whereLink = document.createElement("a");
+          whereLink.className = "where-link";
+          whereLink.href = "https://www.twitch.tv/transforms";
+          whereLink.target = "_blank";
+          whereLink.rel = "noopener";
+          whereLink.textContent = "twitch.tv/transforms ↗";
+          whereWrap.append(whereLabel, whereLink);
+          availSection.append(whereWrap);
         }
 
         const grid = document.createElement("div");
