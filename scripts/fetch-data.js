@@ -11,7 +11,7 @@ const CLIENT_ID = process.env.TWITCH_CLIENT_ID;
 const CLIENT_SECRET = process.env.TWITCH_CLIENT_SECRET;
 
 // Channels pre-fetched for the channel badges page + home preview.
-const CHANNELS = ["ishowspeed", "kaicenat", "xqc", "gamesdonequick", "pokimane"];
+const CHANNELS = ["ishowspeed", "kaicenat", "xqc", "gamesdonequick", "pokimane", "bigbeno03", "missionaryjorbo", "officialdmo", "jackeydavis", "angryginge13", "coreydarbo"];
 
 const OUT_DIR = path.join(__dirname, "..", "api");
 
