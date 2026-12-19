@@ -108,7 +108,7 @@ var ONESIGNAL_APP_ID = "04dcaa9b-4ff8-4075-b015-7999b9f86e03";
 // homepage URL to see the card. It only shows on desktop Chromium browsers
 // (Chrome, Edge, Brave, Opera), since that's where the extension can install.
 (function () {
-  var EXTENSION_LIVE = false;
+  var EXTENSION_LIVE = true;
   var card = document.getElementById("extensionCard");
   if (!card) return;
   var preview = /[?&]preview=extension\b/.test(window.location.search);
