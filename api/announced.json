@@ -2193,14 +2193,6 @@
    "requirement": "Watch 30 minutes",
    "description": "This badge was earned by watching a streamer in the ARC Raiders category for 30 minutes"
   },
-  "set:dragonwilds-prayer-icon": {
-   "id": "1579663157213794304",
-   "start": 1796731200000,
-   "end": 1797724740000,
-   "name": "Dragonwilds Prayer Icon",
-   "requirement": "Watch 60 minutes",
-   "description": "This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. "
-  },
   "set:gold-recap": {
    "id": "1580121648894451722",
    "start": 1796738400000,
