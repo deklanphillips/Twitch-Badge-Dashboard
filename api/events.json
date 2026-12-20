@@ -3199,19 +3199,6 @@
   "confirmed": true
  },
  {
-  "name": "Dragonwilds Prayer Icon",
-  "channel": "RuneScape: Dragonwilds",
-  "description": "This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. ",
-  "requirement": "Watch 60 minutes",
-  "start": "2026-12-08T12:00:00.000Z",
-  "end": "2026-12-19T23:59:00.000Z",
-  "badge": {
-   "set": "dragonwilds-prayer-icon",
-   "version": "1"
-  },
-  "confirmed": true
- },
- {
   "name": "Empoleon",
   "channel": "Pokémon FireRed/LeafGreen",
   "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
