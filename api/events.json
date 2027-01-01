@@ -3290,19 +3290,6 @@
   "confirmed": true
  },
  {
-  "name": "Piplup",
-  "channel": "Pokémon FireRed/LeafGreen",
-  "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-  "requirement": "Watch 20 minutes",
-  "start": "2026-12-10T18:00:00.000Z",
-  "end": "2027-01-01T06:00:00.000Z",
-  "badge": {
-   "set": "piplup",
-   "version": "1"
-  },
-  "confirmed": true
- },
- {
   "name": "Prinplup",
   "channel": "Pokémon FireRed/LeafGreen",
   "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
